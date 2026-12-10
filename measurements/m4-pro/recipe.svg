@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="533" viewBox="0 0 1120 533" role="img" aria-labelledby="heading">
+<title id="heading">Правило из восьми операций</title>
+<rect width="1120" height="533" fill="#101321"/>
+<g font-family="Inter, Arial, sans-serif">
+<text x="36" y="57" fill="#FFFFFF" font-size="34" font-weight="700" text-anchor="start">Правило из восьми операций</text>
+<text x="36" y="96" fill="#A9B4CF" font-size="18" font-weight="400" text-anchor="start">Apple M4 Pro · 30 замеров на вариант · меньше — быстрее</text>
+<path d="M 445.0 131 V 463" stroke="#30384B"/>
+<text x="445.0" y="487" fill="#A9B4CF" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M 624.3333333333334 131 V 463" stroke="#30384B"/>
+<text x="624.3333333333334" y="487" fill="#A9B4CF" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M 803.6666666666667 131 V 463" stroke="#30384B"/>
+<text x="803.6666666666667" y="487" fill="#A9B4CF" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<path d="M 983.0 131 V 463" stroke="#30384B"/>
+<text x="983.0" y="487" fill="#A9B4CF" font-size="17" font-weight="400" text-anchor="middle">15</text>
+<text x="1085" y="511" fill="#A9B4CF" font-size="16" font-weight="400" text-anchor="end">нс на правило</text>
+<text x="36" y="165" fill="#E9EBF4" font-size="19" font-weight="400" text-anchor="start">Clang · готовое правило -O3</text>
+<rect x="445" y="148" width="122.87614288330076" height="22" rx="3" fill="#79B4FF"/>
+<path d="M 564.5455220540365 159 H 571.4363826751709 M 564.5455220540365 154 v 10 M 571.4363826751709 154 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="165" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">3,43</text>
+<text x="36" y="217" fill="#E9EBF4" font-size="19" font-weight="400" text-anchor="start">Clang · готовое правило + настройки CPU</text>
+<rect x="445" y="200" width="126.39359207153325" height="22" rx="3" fill="#79B4FF"/>
+<path d="M 565.5431485493978 211 H 574.9309828440348 M 565.5431485493978 206 v 10 M 574.9309828440348 206 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="217" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">3,52</text>
+<text x="36" y="269" fill="#E9EBF4" font-size="19" font-weight="600" text-anchor="start">Node.js · сгенерированная функция</text>
+<rect x="445" y="252" width="133.5482083638509" height="22" rx="3" fill="#F6D85B"/>
+<path d="M 575.3941885630289 263 H 582.1767899831136 M 575.3941885630289 258 v 10 M 582.1767899831136 258 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="269" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">3,72</text>
+<text x="36" y="321" fill="#E9EBF4" font-size="19" font-weight="400" text-anchor="start">Bun · JavaScriptCore</text>
+<rect x="445" y="304" width="151.12669779459634" height="22" rx="3" fill="#F0A9BF"/>
+<path d="M 593.2449849446615 315 H 602.0442859649659 M 593.2449849446615 310 v 10 M 602.0442859649659 310 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="321" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">4,21</text>
+<text x="36" y="373" fill="#E9EBF4" font-size="19" font-weight="400" text-anchor="start">Clang · интерпретатор -O3 + LTO</text>
+<rect x="445" y="356" width="442.98762054443364" height="22" rx="3" fill="#79B4FF"/>
+<path d="M 877.7660706837971 367 H 907.9976834615072 M 877.7660706837971 362 v 10 M 907.9976834615072 362 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="373" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">12,35</text>
+<text x="36" y="425" fill="#E9EBF4" font-size="19" font-weight="400" text-anchor="start">Clang · интерпретатор -O3</text>
+<rect x="445" y="408" width="455.2330530802409" height="22" rx="3" fill="#79B4FF"/>
+<path d="M 884.6868607838949 419 H 913.0243993123372 M 884.6868607838949 414 v 10 M 913.0243993123372 414 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="425" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">12,69</text>
+</g>
+</svg>

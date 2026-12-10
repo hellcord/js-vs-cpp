@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="585" viewBox="0 0 1120 585" role="img" aria-labelledby="heading">
+<title id="heading">update() для восьми типов</title>
+<rect width="1120" height="585" fill="#101321"/>
+<g font-family="Inter, Arial, sans-serif">
+<text x="36" y="57" fill="#FFFFFF" font-size="34" font-weight="700" text-anchor="start">update() для восьми типов</text>
+<text x="36" y="96" fill="#A9B4CF" font-size="18" font-weight="400" text-anchor="start">Apple M4 Pro · 30 замеров на вариант · меньше — быстрее</text>
+<path d="M 445.0 131 V 515" stroke="#30384B"/>
+<text x="445.0" y="539" fill="#A9B4CF" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M 579.5 131 V 515" stroke="#30384B"/>
+<text x="579.5" y="539" fill="#A9B4CF" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M 714.0 131 V 515" stroke="#30384B"/>
+<text x="714.0" y="539" fill="#A9B4CF" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M 848.5 131 V 515" stroke="#30384B"/>
+<text x="848.5" y="539" fill="#A9B4CF" font-size="17" font-weight="400" text-anchor="middle">6</text>
+<path d="M 983.0 131 V 515" stroke="#30384B"/>
+<text x="983.0" y="539" fill="#A9B4CF" font-size="17" font-weight="400" text-anchor="middle">8</text>
+<text x="1085" y="563" fill="#A9B4CF" font-size="16" font-weight="400" text-anchor="end">нс на вызов update()</text>
+<text x="36" y="165" fill="#E9EBF4" font-size="19" font-weight="400" text-anchor="start">Clang · прямой вызов + LTO</text>
+<rect x="445" y="148" width="56.52531635761261" height="22" rx="3" fill="#79B4FF"/>
+<path d="M 499.6413144469261 159 H 504.57502871751785 M 499.6413144469261 154 v 10 M 504.57502871751785 154 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="165" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">0,84</text>
+<text x="36" y="217" fill="#E9EBF4" font-size="19" font-weight="400" text-anchor="start">Clang · -O3</text>
+<rect x="445" y="200" width="61.22984564304352" height="22" rx="3" fill="#79B4FF"/>
+<path d="M 504.01115733385086 211 H 512.9906744360924 M 504.01115733385086 206 v 10 M 512.9906744360924 206 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="217" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">0,91</text>
+<text x="36" y="269" fill="#E9EBF4" font-size="19" font-weight="400" text-anchor="start">Clang · -O3 + настройки CPU</text>
+<rect x="445" y="252" width="62.05958700180054" height="22" rx="3" fill="#79B4FF"/>
+<path d="M 504.856916308403 263 H 516.2561676502228 M 504.856916308403 258 v 10 M 516.2561676502228 258 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="269" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">0,92</text>
+<text x="36" y="321" fill="#E9EBF4" font-size="19" font-weight="400" text-anchor="start">Clang · -O3 + LTO + PGO</text>
+<rect x="445" y="304" width="65.00041484832764" height="22" rx="3" fill="#79B4FF"/>
+<path d="M 508.76718670129776 315 H 513.3207431435585 M 508.76718670129776 310 v 10 M 513.3207431435585 310 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="321" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">0,97</text>
+<text x="36" y="373" fill="#E9EBF4" font-size="19" font-weight="400" text-anchor="start">Clang · -O3 + LTO</text>
+<rect x="445" y="356" width="66.10272824764252" height="22" rx="3" fill="#79B4FF"/>
+<path d="M 509.41917902231216 367 H 512.427508533001 M 509.41917902231216 362 v 10 M 512.427508533001 362 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="373" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">0,98</text>
+<text x="36" y="425" fill="#E9EBF4" font-size="19" font-weight="400" text-anchor="start">Bun · JavaScriptCore</text>
+<rect x="445" y="408" width="142.64070069789886" height="22" rx="3" fill="#F0A9BF"/>
+<path d="M 584.0899367928505 419 H 591.5923379063606 M 584.0899367928505 414 v 10 M 591.5923379063606 414 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="425" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">2,12</text>
+<text x="36" y="477" fill="#E9EBF4" font-size="19" font-weight="600" text-anchor="start">Node.js · V8</text>
+<rect x="445" y="460" width="373.91673028469086" height="22" rx="3" fill="#F6D85B"/>
+<path d="M 814.5582552552223 471 H 833.2815654277802 M 814.5582552552223 466 v 10 M 833.2815654277802 466 v 10" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1085" y="477" fill="#FFFFFF" font-size="19" font-weight="650" text-anchor="end">5,56</text>
+</g>
+</svg>

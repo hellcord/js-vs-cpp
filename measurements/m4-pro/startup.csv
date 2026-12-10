@@ -1,0 +1,1801 @@
+workload,variant,pass,ns
+poly8,clang -O3 + LTO direct,1,5477125
+poly8,clang -O3 + LTO direct,1,4233500
+poly8,clang -O3 + LTO direct,1,3319542
+poly8,clang -O3 + LTO direct,1,3187166
+poly8,clang -O3 + LTO direct,1,2851625
+poly8,clang -O3 + LTO direct,1,2571542
+mono-b,clang -O3 + host CPU,1,5588708
+mono-b,clang -O3 + host CPU,1,4645000
+mono-b,clang -O3 + host CPU,1,3597250
+mono-b,clang -O3 + host CPU,1,3803042
+mono-b,clang -O3 + host CPU,1,3046209
+mono-b,clang -O3 + host CPU,1,3157125
+poly8,clang -O3 + host CPU,1,2710875
+poly8,clang -O3 + host CPU,1,2400791
+poly8,clang -O3 + host CPU,1,2279000
+poly8,clang -O3 + host CPU,1,2202541
+poly8,clang -O3 + host CPU,1,2446250
+poly8,clang -O3 + host CPU,1,2200541
+poly8,clang -O3 + LTO + PGO (poly8),1,2695791
+poly8,clang -O3 + LTO + PGO (poly8),1,2116125
+poly8,clang -O3 + LTO + PGO (poly8),1,2376833
+poly8,clang -O3 + LTO + PGO (poly8),1,2484208
+poly8,clang -O3 + LTO + PGO (poly8),1,2992958
+poly8,clang -O3 + LTO + PGO (poly8),1,2959583
+mono-c,Bun / JavaScriptCore,1,7325750
+mono-c,Bun / JavaScriptCore,1,7047542
+mono-c,Bun / JavaScriptCore,1,7573959
+mono-c,Bun / JavaScriptCore,1,7515292
+mono-c,Bun / JavaScriptCore,1,7526834
+mono-c,Bun / JavaScriptCore,1,7563959
+mono-a,clang -O3 + LTO + PGO (mono-a),1,4817417
+mono-a,clang -O3 + LTO + PGO (mono-a),1,4171584
+mono-a,clang -O3 + LTO + PGO (mono-a),1,3557041
+mono-a,clang -O3 + LTO + PGO (mono-a),1,3530625
+mono-a,clang -O3 + LTO + PGO (mono-a),1,3401208
+mono-a,clang -O3 + LTO + PGO (mono-a),1,3205042
+mono-c,clang -O3 + LTO,1,3646083
+mono-c,clang -O3 + LTO,1,2605292
+mono-c,clang -O3 + LTO,1,2667917
+mono-c,clang -O3 + LTO,1,2822000
+mono-c,clang -O3 + LTO,1,2821208
+mono-c,clang -O3 + LTO,1,2564125
+mono-a,Node / V8 without inlining,1,87708500
+mono-a,Node / V8 without inlining,1,87376791
+mono-a,Node / V8 without inlining,1,85862709
+mono-a,Node / V8 without inlining,1,86710417
+mono-a,Node / V8 without inlining,1,85122667
+mono-a,Node / V8 without inlining,1,86872542
+recipe,clang -O3 + host CPU native recipe,1,2891875
+recipe,clang -O3 + host CPU native recipe,1,2265000
+recipe,clang -O3 + host CPU native recipe,1,1992792
+recipe,clang -O3 + host CPU native recipe,1,2113000
+recipe,clang -O3 + host CPU native recipe,1,2143750
+recipe,clang -O3 + host CPU native recipe,1,2044583
+mono-b,clang -O3 + LTO + PGO (mono-c),1,3453084
+mono-b,clang -O3 + LTO + PGO (mono-c),1,3081083
+mono-b,clang -O3 + LTO + PGO (mono-c),1,2852750
+mono-b,clang -O3 + LTO + PGO (mono-c),1,2830750
+mono-b,clang -O3 + LTO + PGO (mono-c),1,2666625
+mono-b,clang -O3 + LTO + PGO (mono-c),1,2662083
+mono-a,clang -O3 + LTO + PGO (poly8),1,2573750
+mono-a,clang -O3 + LTO + PGO (poly8),1,2777000
+mono-a,clang -O3 + LTO + PGO (poly8),1,2502042
+mono-a,clang -O3 + LTO + PGO (poly8),1,2501375
+mono-a,clang -O3 + LTO + PGO (poly8),1,2277209
+mono-a,clang -O3 + LTO + PGO (poly8),1,2111875
+poly8,clang -O3 + LTO + PGO (mono-b),1,3518375
+poly8,clang -O3 + LTO + PGO (mono-b),1,3095625
+poly8,clang -O3 + LTO + PGO (mono-b),1,3098666
+poly8,clang -O3 + LTO + PGO (mono-b),1,2624666
+poly8,clang -O3 + LTO + PGO (mono-b),1,2649250
+poly8,clang -O3 + LTO + PGO (mono-b),1,2745208
+mono-c,clang -O3 + host CPU,1,2882917
+mono-c,clang -O3 + host CPU,1,2244625
+mono-c,clang -O3 + host CPU,1,2204875
+mono-c,clang -O3 + host CPU,1,2357333
+mono-c,clang -O3 + host CPU,1,2233167
+mono-c,clang -O3 + host CPU,1,2313584
+poly8,clang -O3,1,5990709
+poly8,clang -O3,1,4880208
+poly8,clang -O3,1,3981666
+poly8,clang -O3,1,3421166
+poly8,clang -O3,1,3162333
+poly8,clang -O3,1,2604000
+recipe,Node / V8 recipe interpreter,1,83703292
+recipe,Node / V8 recipe interpreter,1,82593958
+recipe,Node / V8 recipe interpreter,1,84741000
+recipe,Node / V8 recipe interpreter,1,83467250
+recipe,Node / V8 recipe interpreter,1,82404916
+recipe,Node / V8 recipe interpreter,1,82733375
+mono-a,clang -O3,1,2610084
+mono-a,clang -O3,1,2116792
+mono-a,clang -O3,1,2153583
+mono-a,clang -O3,1,1877417
+mono-a,clang -O3,1,2162625
+mono-a,clang -O3,1,1951166
+poly8,Node / V8,1,82840875
+poly8,Node / V8,1,83766334
+poly8,Node / V8,1,82827166
+poly8,Node / V8,1,85472500
+poly8,Node / V8,1,84376333
+poly8,Node / V8,1,83436583
+mono-a,clang -O3 + LTO,1,2754083
+mono-a,clang -O3 + LTO,1,2132667
+mono-a,clang -O3 + LTO,1,2154292
+mono-a,clang -O3 + LTO,1,2128667
+mono-a,clang -O3 + LTO,1,2175459
+mono-a,clang -O3 + LTO,1,1988250
+poly8,Node / V8 without inlining,1,86434375
+poly8,Node / V8 without inlining,1,87243792
+poly8,Node / V8 without inlining,1,86840916
+poly8,Node / V8 without inlining,1,87306875
+poly8,Node / V8 without inlining,1,86083208
+poly8,Node / V8 without inlining,1,86396791
+mono-a,Node / V8,1,83005042
+mono-a,Node / V8,1,82997792
+mono-a,Node / V8,1,85111458
+mono-a,Node / V8,1,83019834
+mono-a,Node / V8,1,82967208
+mono-a,Node / V8,1,83050167
+poly8,clang -O3 direct,1,2533416
+poly8,clang -O3 direct,1,2334959
+poly8,clang -O3 direct,1,2859250
+poly8,clang -O3 direct,1,2626666
+poly8,clang -O3 direct,1,2448834
+poly8,clang -O3 direct,1,2273417
+recipe,clang -O3 native recipe,1,2381667
+recipe,clang -O3 native recipe,1,2055000
+recipe,clang -O3 native recipe,1,2334500
+recipe,clang -O3 native recipe,1,1995125
+recipe,clang -O3 native recipe,1,2371292
+recipe,clang -O3 native recipe,1,2311958
+mono-c,clang -O3 + LTO direct,1,2363833
+mono-c,clang -O3 + LTO direct,1,1990291
+mono-c,clang -O3 + LTO direct,1,2111834
+mono-c,clang -O3 + LTO direct,1,2022500
+mono-c,clang -O3 + LTO direct,1,1934666
+mono-c,clang -O3 + LTO direct,1,2227084
+mono-a,clang -O3 direct,1,2064125
+mono-a,clang -O3 direct,1,1950375
+mono-a,clang -O3 direct,1,2280500
+mono-a,clang -O3 direct,1,2038917
+mono-a,clang -O3 direct,1,2048667
+mono-a,clang -O3 direct,1,1971416
+mono-b,clang -O3,1,2297750
+mono-b,clang -O3,1,2315958
+mono-b,clang -O3,1,2179833
+mono-b,clang -O3,1,2000291
+mono-b,clang -O3,1,1934791
+mono-b,clang -O3,1,1932083
+recipe,Node / V8 --jitless,1,87689875
+recipe,Node / V8 --jitless,1,87765375
+recipe,Node / V8 --jitless,1,87509542
+recipe,Node / V8 --jitless,1,86859875
+recipe,Node / V8 --jitless,1,93072208
+recipe,Node / V8 --jitless,1,89245375
+mono-a,Bun / JavaScriptCore,1,7706791
+mono-a,Bun / JavaScriptCore,1,7052458
+mono-a,Bun / JavaScriptCore,1,6422375
+mono-a,Bun / JavaScriptCore,1,6195041
+mono-a,Bun / JavaScriptCore,1,6608708
+mono-a,Bun / JavaScriptCore,1,7087791
+poly8,Node / V8 --jitless,1,86786375
+poly8,Node / V8 --jitless,1,95566500
+poly8,Node / V8 --jitless,1,89858458
+poly8,Node / V8 --jitless,1,88015041
+poly8,Node / V8 --jitless,1,87371750
+poly8,Node / V8 --jitless,1,87233958
+mono-c,clang -O3 + LTO + PGO (mono-a),1,2669750
+mono-c,clang -O3 + LTO + PGO (mono-a),1,2392458
+mono-c,clang -O3 + LTO + PGO (mono-a),1,2613333
+mono-c,clang -O3 + LTO + PGO (mono-a),1,2362167
+mono-c,clang -O3 + LTO + PGO (mono-a),1,2474000
+mono-c,clang -O3 + LTO + PGO (mono-a),1,2048125
+poly8,clang -O3 + LTO,1,2625333
+poly8,clang -O3 + LTO,1,1861458
+poly8,clang -O3 + LTO,1,2210458
+poly8,clang -O3 + LTO,1,2642000
+poly8,clang -O3 + LTO,1,2663666
+poly8,clang -O3 + LTO,1,2497917
+recipe,clang -O3 + LTO recipe interpreter,1,2775916
+recipe,clang -O3 + LTO recipe interpreter,1,1950417
+recipe,clang -O3 + LTO recipe interpreter,1,2067584
+recipe,clang -O3 + LTO recipe interpreter,1,1905417
+recipe,clang -O3 + LTO recipe interpreter,1,2180458
+recipe,clang -O3 + LTO recipe interpreter,1,2221916
+mono-c,Node / V8 --jitless,1,86966583
+mono-c,Node / V8 --jitless,1,87024584
+mono-c,Node / V8 --jitless,1,87321459
+mono-c,Node / V8 --jitless,1,86371333
+mono-c,Node / V8 --jitless,1,86539750
+mono-c,Node / V8 --jitless,1,87848417
+poly8,clang -O3 + LTO + PGO (mono-c),1,2754333
+poly8,clang -O3 + LTO + PGO (mono-c),1,2043875
+poly8,clang -O3 + LTO + PGO (mono-c),1,2185250
+poly8,clang -O3 + LTO + PGO (mono-c),1,2231834
+poly8,clang -O3 + LTO + PGO (mono-c),1,2161041
+poly8,clang -O3 + LTO + PGO (mono-c),1,1965916
+mono-a,clang -O3 + LTO + PGO (mono-c),1,2646375
+mono-a,clang -O3 + LTO + PGO (mono-c),1,2243250
+mono-a,clang -O3 + LTO + PGO (mono-c),1,2362042
+mono-a,clang -O3 + LTO + PGO (mono-c),1,2020459
+mono-a,clang -O3 + LTO + PGO (mono-c),1,1833667
+mono-a,clang -O3 + LTO + PGO (mono-c),1,2041958
+mono-c,clang -O3 direct,1,2591667
+mono-c,clang -O3 direct,1,2246167
+mono-c,clang -O3 direct,1,2140750
+mono-c,clang -O3 direct,1,2103875
+mono-c,clang -O3 direct,1,2086958
+mono-c,clang -O3 direct,1,1963125
+mono-a,clang -O3 + LTO direct,1,2131125
+mono-a,clang -O3 + LTO direct,1,2153625
+mono-a,clang -O3 + LTO direct,1,1877875
+mono-a,clang -O3 + LTO direct,1,1965667
+mono-a,clang -O3 + LTO direct,1,2010125
+mono-a,clang -O3 + LTO direct,1,2001708
+recipe,clang -O3 recipe interpreter,1,2675250
+recipe,clang -O3 recipe interpreter,1,2015375
+recipe,clang -O3 recipe interpreter,1,2025416
+recipe,clang -O3 recipe interpreter,1,1996125
+recipe,clang -O3 recipe interpreter,1,2017042
+recipe,clang -O3 recipe interpreter,1,2120500
+mono-b,Bun / JavaScriptCore,1,6808125
+mono-b,Bun / JavaScriptCore,1,6060333
+mono-b,Bun / JavaScriptCore,1,6310625
+mono-b,Bun / JavaScriptCore,1,6773042
+mono-b,Bun / JavaScriptCore,1,6363750
+mono-b,Bun / JavaScriptCore,1,6436834
+mono-b,clang -O3 + LTO + PGO (mono-b),1,2276916
+mono-b,clang -O3 + LTO + PGO (mono-b),1,2012042
+mono-b,clang -O3 + LTO + PGO (mono-b),1,2148375
+mono-b,clang -O3 + LTO + PGO (mono-b),1,2060667
+mono-b,clang -O3 + LTO + PGO (mono-b),1,2072208
+mono-b,clang -O3 + LTO + PGO (mono-b),1,2072000
+poly8,Bun / JavaScriptCore,1,7072334
+poly8,Bun / JavaScriptCore,1,6596541
+poly8,Bun / JavaScriptCore,1,6716875
+poly8,Bun / JavaScriptCore,1,6078625
+poly8,Bun / JavaScriptCore,1,6091584
+poly8,Bun / JavaScriptCore,1,6274792
+mono-b,clang -O3 direct,1,2928416
+mono-b,clang -O3 direct,1,2589750
+mono-b,clang -O3 direct,1,1965416
+mono-b,clang -O3 direct,1,2149583
+mono-b,clang -O3 direct,1,2268833
+mono-b,clang -O3 direct,1,2094833
+recipe,Bun / JavaScriptCore,1,7319083
+recipe,Bun / JavaScriptCore,1,6748375
+recipe,Bun / JavaScriptCore,1,6287292
+recipe,Bun / JavaScriptCore,1,6666667
+recipe,Bun / JavaScriptCore,1,6810500
+recipe,Bun / JavaScriptCore,1,6115292
+mono-c,clang -O3 + LTO + PGO (mono-b),1,2980958
+mono-c,clang -O3 + LTO + PGO (mono-b),1,2139375
+mono-c,clang -O3 + LTO + PGO (mono-b),1,2322667
+mono-c,clang -O3 + LTO + PGO (mono-b),1,2218417
+mono-c,clang -O3 + LTO + PGO (mono-b),1,1959000
+mono-c,clang -O3 + LTO + PGO (mono-b),1,1874166
+mono-b,clang -O3 + LTO,1,2685791
+mono-b,clang -O3 + LTO,1,2158958
+mono-b,clang -O3 + LTO,1,2033709
+mono-b,clang -O3 + LTO,1,1897209
+mono-b,clang -O3 + LTO,1,1999125
+mono-b,clang -O3 + LTO,1,1926333
+mono-b,Node / V8 --jitless,1,89573958
+mono-b,Node / V8 --jitless,1,87034291
+mono-b,Node / V8 --jitless,1,87263417
+mono-b,Node / V8 --jitless,1,86316917
+mono-b,Node / V8 --jitless,1,86774084
+mono-b,Node / V8 --jitless,1,87397666
+mono-b,Node / V8,1,84817709
+mono-b,Node / V8,1,84936334
+mono-b,Node / V8,1,84074125
+mono-b,Node / V8,1,84693208
+mono-b,Node / V8,1,82522042
+mono-b,Node / V8,1,85938333
+mono-a,clang -O3 + host CPU,1,2410500
+mono-a,clang -O3 + host CPU,1,2047958
+mono-a,clang -O3 + host CPU,1,2150834
+mono-a,clang -O3 + host CPU,1,2665583
+mono-a,clang -O3 + host CPU,1,2110625
+mono-a,clang -O3 + host CPU,1,2034208
+mono-b,Node / V8 without inlining,1,88996709
+mono-b,Node / V8 without inlining,1,86942459
+mono-b,Node / V8 without inlining,1,87082041
+mono-b,Node / V8 without inlining,1,86494291
+mono-b,Node / V8 without inlining,1,88717250
+mono-b,Node / V8 without inlining,1,87943667
+mono-b,clang -O3 + LTO + PGO (poly8),1,2703209
+mono-b,clang -O3 + LTO + PGO (poly8),1,2323166
+mono-b,clang -O3 + LTO + PGO (poly8),1,2577959
+mono-b,clang -O3 + LTO + PGO (poly8),1,2643042
+mono-b,clang -O3 + LTO + PGO (poly8),1,2481167
+mono-b,clang -O3 + LTO + PGO (poly8),1,2077833
+poly8,clang -O3 + LTO + PGO (mono-a),1,2494791
+poly8,clang -O3 + LTO + PGO (mono-a),1,2453542
+poly8,clang -O3 + LTO + PGO (mono-a),1,2652542
+poly8,clang -O3 + LTO + PGO (mono-a),1,2061000
+poly8,clang -O3 + LTO + PGO (mono-a),1,2061333
+poly8,clang -O3 + LTO + PGO (mono-a),1,2224125
+mono-b,clang -O3 + LTO + PGO (mono-a),1,2785792
+mono-b,clang -O3 + LTO + PGO (mono-a),1,2045792
+mono-b,clang -O3 + LTO + PGO (mono-a),1,2019042
+mono-b,clang -O3 + LTO + PGO (mono-a),1,1963541
+mono-b,clang -O3 + LTO + PGO (mono-a),1,2267375
+mono-b,clang -O3 + LTO + PGO (mono-a),1,2070042
+mono-b,clang -O3 + LTO direct,1,2348666
+mono-b,clang -O3 + LTO direct,1,2410208
+mono-b,clang -O3 + LTO direct,1,2318500
+mono-b,clang -O3 + LTO direct,1,1986291
+mono-b,clang -O3 + LTO direct,1,2113833
+mono-b,clang -O3 + LTO direct,1,1918542
+mono-c,clang -O3,1,2447166
+mono-c,clang -O3,1,2274833
+mono-c,clang -O3,1,2010916
+mono-c,clang -O3,1,2189042
+mono-c,clang -O3,1,2127292
+mono-c,clang -O3,1,2041542
+mono-a,Node / V8 --jitless,1,87738000
+mono-a,Node / V8 --jitless,1,87156667
+mono-a,Node / V8 --jitless,1,86542167
+mono-a,Node / V8 --jitless,1,91653541
+mono-a,Node / V8 --jitless,1,108469833
+mono-a,Node / V8 --jitless,1,86231292
+mono-c,Node / V8,1,85392583
+mono-c,Node / V8,1,84187667
+mono-c,Node / V8,1,83184458
+mono-c,Node / V8,1,86179625
+mono-c,Node / V8,1,83731417
+mono-c,Node / V8,1,83356375
+recipe,Node / V8,1,82729458
+recipe,Node / V8,1,83082375
+recipe,Node / V8,1,89588416
+recipe,Node / V8,1,99061292
+recipe,Node / V8,1,86709625
+recipe,Node / V8,1,85497834
+mono-c,clang -O3 + LTO + PGO (mono-c),1,2923125
+mono-c,clang -O3 + LTO + PGO (mono-c),1,2122917
+mono-c,clang -O3 + LTO + PGO (mono-c),1,2245500
+mono-c,clang -O3 + LTO + PGO (mono-c),1,2030041
+mono-c,clang -O3 + LTO + PGO (mono-c),1,2016666
+mono-c,clang -O3 + LTO + PGO (mono-c),1,2589625
+mono-c,clang -O3 + LTO + PGO (poly8),1,2674792
+mono-c,clang -O3 + LTO + PGO (poly8),1,2318000
+mono-c,clang -O3 + LTO + PGO (poly8),1,2514875
+mono-c,clang -O3 + LTO + PGO (poly8),1,2426834
+mono-c,clang -O3 + LTO + PGO (poly8),1,2226125
+mono-c,clang -O3 + LTO + PGO (poly8),1,3063708
+mono-a,clang -O3 + LTO + PGO (mono-b),1,2767167
+mono-a,clang -O3 + LTO + PGO (mono-b),1,2660709
+mono-a,clang -O3 + LTO + PGO (mono-b),1,2057750
+mono-a,clang -O3 + LTO + PGO (mono-b),1,2322291
+mono-a,clang -O3 + LTO + PGO (mono-b),1,2556333
+mono-a,clang -O3 + LTO + PGO (mono-b),1,2182209
+mono-c,Node / V8 without inlining,1,88594375
+mono-c,Node / V8 without inlining,1,88979750
+mono-c,Node / V8 without inlining,1,89297667
+mono-c,Node / V8 without inlining,1,96758042
+mono-c,Node / V8 without inlining,1,90809333
+mono-c,Node / V8 without inlining,1,90799417
+mono-c,clang -O3 + LTO,2,3025875
+mono-c,clang -O3 + LTO,2,2605000
+mono-c,clang -O3 + LTO,2,2526291
+mono-c,clang -O3 + LTO,2,2175500
+mono-c,clang -O3 + LTO,2,2299917
+mono-c,clang -O3 + LTO,2,2314959
+mono-b,Node / V8 without inlining,2,88974167
+mono-b,Node / V8 without inlining,2,91367334
+mono-b,Node / V8 without inlining,2,88989917
+mono-b,Node / V8 without inlining,2,90209125
+mono-b,Node / V8 without inlining,2,89185625
+mono-b,Node / V8 without inlining,2,87773958
+mono-b,Node / V8,2,85557333
+mono-b,Node / V8,2,84642000
+mono-b,Node / V8,2,84130792
+mono-b,Node / V8,2,83865792
+mono-b,Node / V8,2,84732625
+mono-b,Node / V8,2,84850792
+recipe,Node / V8 --jitless,2,87346917
+recipe,Node / V8 --jitless,2,86332958
+recipe,Node / V8 --jitless,2,86964250
+recipe,Node / V8 --jitless,2,90351000
+recipe,Node / V8 --jitless,2,86279584
+recipe,Node / V8 --jitless,2,87428875
+recipe,clang -O3 native recipe,2,2656334
+recipe,clang -O3 native recipe,2,1907250
+recipe,clang -O3 native recipe,2,2040500
+recipe,clang -O3 native recipe,2,2005166
+recipe,clang -O3 native recipe,2,2355583
+recipe,clang -O3 native recipe,2,2207584
+poly8,clang -O3 + LTO,2,2724042
+poly8,clang -O3 + LTO,2,2191583
+poly8,clang -O3 + LTO,2,2130958
+poly8,clang -O3 + LTO,2,2105958
+poly8,clang -O3 + LTO,2,2184375
+poly8,clang -O3 + LTO,2,2094833
+mono-b,clang -O3 + LTO + PGO (mono-c),2,2589875
+mono-b,clang -O3 + LTO + PGO (mono-c),2,2177417
+mono-b,clang -O3 + LTO + PGO (mono-c),2,2208125
+mono-b,clang -O3 + LTO + PGO (mono-c),2,2115208
+mono-b,clang -O3 + LTO + PGO (mono-c),2,1905916
+mono-b,clang -O3 + LTO + PGO (mono-c),2,2258250
+mono-c,clang -O3 direct,2,2698083
+mono-c,clang -O3 direct,2,2238541
+mono-c,clang -O3 direct,2,2160208
+mono-c,clang -O3 direct,2,2061000
+mono-c,clang -O3 direct,2,2047792
+mono-c,clang -O3 direct,2,1974167
+mono-a,Node / V8,2,81969708
+mono-a,Node / V8,2,83609583
+mono-a,Node / V8,2,83053417
+mono-a,Node / V8,2,84278708
+mono-a,Node / V8,2,84098667
+mono-a,Node / V8,2,83772625
+mono-a,clang -O3 + LTO + PGO (mono-b),2,2927375
+mono-a,clang -O3 + LTO + PGO (mono-b),2,2210834
+mono-a,clang -O3 + LTO + PGO (mono-b),2,2008667
+mono-a,clang -O3 + LTO + PGO (mono-b),2,1982292
+mono-a,clang -O3 + LTO + PGO (mono-b),2,2023458
+mono-a,clang -O3 + LTO + PGO (mono-b),2,2465417
+mono-b,clang -O3 + LTO,2,2943750
+mono-b,clang -O3 + LTO,2,2450709
+mono-b,clang -O3 + LTO,2,2108417
+mono-b,clang -O3 + LTO,2,2447709
+mono-b,clang -O3 + LTO,2,2254000
+mono-b,clang -O3 + LTO,2,2225542
+mono-a,Node / V8 --jitless,2,88401459
+mono-a,Node / V8 --jitless,2,89957500
+mono-a,Node / V8 --jitless,2,86575791
+mono-a,Node / V8 --jitless,2,89738083
+mono-a,Node / V8 --jitless,2,88404584
+mono-a,Node / V8 --jitless,2,88924208
+poly8,clang -O3 + LTO direct,2,2531541
+poly8,clang -O3 + LTO direct,2,2153208
+poly8,clang -O3 + LTO direct,2,2269583
+poly8,clang -O3 + LTO direct,2,2189792
+poly8,clang -O3 + LTO direct,2,2032333
+poly8,clang -O3 + LTO direct,2,1926417
+mono-a,clang -O3 + LTO + PGO (mono-c),2,2677959
+mono-a,clang -O3 + LTO + PGO (mono-c),2,2139292
+mono-a,clang -O3 + LTO + PGO (mono-c),2,1986875
+mono-a,clang -O3 + LTO + PGO (mono-c),2,2241834
+mono-a,clang -O3 + LTO + PGO (mono-c),2,2231834
+mono-a,clang -O3 + LTO + PGO (mono-c),2,2277292
+poly8,Node / V8 --jitless,2,87034625
+poly8,Node / V8 --jitless,2,89849375
+poly8,Node / V8 --jitless,2,86840125
+poly8,Node / V8 --jitless,2,85582916
+poly8,Node / V8 --jitless,2,87659042
+poly8,Node / V8 --jitless,2,86987625
+mono-a,Bun / JavaScriptCore,2,7167125
+mono-a,Bun / JavaScriptCore,2,6186000
+mono-a,Bun / JavaScriptCore,2,6043959
+mono-a,Bun / JavaScriptCore,2,6694375
+mono-a,Bun / JavaScriptCore,2,6209667
+mono-a,Bun / JavaScriptCore,2,6301917
+mono-b,clang -O3 + LTO + PGO (poly8),2,2325250
+mono-b,clang -O3 + LTO + PGO (poly8),2,2067083
+mono-b,clang -O3 + LTO + PGO (poly8),2,2120875
+mono-b,clang -O3 + LTO + PGO (poly8),2,2652875
+mono-b,clang -O3 + LTO + PGO (poly8),2,2218834
+mono-b,clang -O3 + LTO + PGO (poly8),2,1927542
+mono-b,clang -O3 + LTO direct,2,2520250
+mono-b,clang -O3 + LTO direct,2,2156125
+mono-b,clang -O3 + LTO direct,2,2073166
+mono-b,clang -O3 + LTO direct,2,1946666
+mono-b,clang -O3 + LTO direct,2,2072291
+mono-b,clang -O3 + LTO direct,2,2036625
+recipe,Node / V8,2,83067708
+recipe,Node / V8,2,83696958
+recipe,Node / V8,2,84590083
+recipe,Node / V8,2,85145250
+recipe,Node / V8,2,83978541
+recipe,Node / V8,2,84930583
+mono-c,Bun / JavaScriptCore,2,6800583
+mono-c,Bun / JavaScriptCore,2,6406667
+mono-c,Bun / JavaScriptCore,2,6228125
+mono-c,Bun / JavaScriptCore,2,6238541
+mono-c,Bun / JavaScriptCore,2,6705417
+mono-c,Bun / JavaScriptCore,2,6194375
+mono-b,clang -O3 + LTO + PGO (mono-b),2,2246167
+mono-b,clang -O3 + LTO + PGO (mono-b),2,2373292
+mono-b,clang -O3 + LTO + PGO (mono-b),2,2115583
+mono-b,clang -O3 + LTO + PGO (mono-b),2,2121083
+mono-b,clang -O3 + LTO + PGO (mono-b),2,2155541
+mono-b,clang -O3 + LTO + PGO (mono-b),2,1841792
+mono-c,clang -O3 + LTO + PGO (mono-a),2,2700708
+mono-c,clang -O3 + LTO + PGO (mono-a),2,2232167
+mono-c,clang -O3 + LTO + PGO (mono-a),2,1870958
+mono-c,clang -O3 + LTO + PGO (mono-a),2,2074709
+mono-c,clang -O3 + LTO + PGO (mono-a),2,1951625
+mono-c,clang -O3 + LTO + PGO (mono-a),2,1786959
+poly8,clang -O3 + LTO + PGO (mono-c),2,2719791
+poly8,clang -O3 + LTO + PGO (mono-c),2,1995708
+poly8,clang -O3 + LTO + PGO (mono-c),2,1923541
+poly8,clang -O3 + LTO + PGO (mono-c),2,1878834
+poly8,clang -O3 + LTO + PGO (mono-c),2,1955959
+poly8,clang -O3 + LTO + PGO (mono-c),2,1883459
+mono-a,Node / V8 without inlining,2,94462083
+mono-a,Node / V8 without inlining,2,87918625
+mono-a,Node / V8 without inlining,2,86833375
+mono-a,Node / V8 without inlining,2,88906375
+mono-a,Node / V8 without inlining,2,89697334
+mono-a,Node / V8 without inlining,2,90453083
+recipe,clang -O3 + host CPU native recipe,2,2630250
+recipe,clang -O3 + host CPU native recipe,2,2469209
+recipe,clang -O3 + host CPU native recipe,2,2303875
+recipe,clang -O3 + host CPU native recipe,2,2272792
+recipe,clang -O3 + host CPU native recipe,2,2161167
+recipe,clang -O3 + host CPU native recipe,2,2288417
+mono-c,Node / V8 without inlining,2,101252709
+mono-c,Node / V8 without inlining,2,122844709
+mono-c,Node / V8 without inlining,2,116386750
+mono-c,Node / V8 without inlining,2,90378750
+mono-c,Node / V8 without inlining,2,89166041
+mono-c,Node / V8 without inlining,2,89310584
+mono-c,clang -O3,2,2873750
+mono-c,clang -O3,2,2502708
+mono-c,clang -O3,2,2376875
+mono-c,clang -O3,2,2214833
+mono-c,clang -O3,2,2377417
+mono-c,clang -O3,2,2981375
+mono-c,clang -O3 + LTO + PGO (poly8),2,2794209
+mono-c,clang -O3 + LTO + PGO (poly8),2,2125500
+mono-c,clang -O3 + LTO + PGO (poly8),2,2098708
+mono-c,clang -O3 + LTO + PGO (poly8),2,1950792
+mono-c,clang -O3 + LTO + PGO (poly8),2,2214125
+mono-c,clang -O3 + LTO + PGO (poly8),2,2063875
+mono-b,clang -O3 direct,2,7644959
+mono-b,clang -O3 direct,2,6552083
+mono-b,clang -O3 direct,2,4933958
+mono-b,clang -O3 direct,2,4251291
+mono-b,clang -O3 direct,2,2622042
+mono-b,clang -O3 direct,2,2975125
+mono-c,Node / V8 --jitless,2,88920750
+mono-c,Node / V8 --jitless,2,96463042
+mono-c,Node / V8 --jitless,2,89559708
+mono-c,Node / V8 --jitless,2,87509334
+mono-c,Node / V8 --jitless,2,88410625
+mono-c,Node / V8 --jitless,2,90591708
+poly8,clang -O3 direct,2,2691792
+poly8,clang -O3 direct,2,2061375
+poly8,clang -O3 direct,2,1958458
+poly8,clang -O3 direct,2,1915334
+poly8,clang -O3 direct,2,1941375
+poly8,clang -O3 direct,2,2224833
+mono-a,clang -O3 + LTO + PGO (poly8),2,2204250
+mono-a,clang -O3 + LTO + PGO (poly8),2,1924708
+mono-a,clang -O3 + LTO + PGO (poly8),2,2098000
+mono-a,clang -O3 + LTO + PGO (poly8),2,2318458
+mono-a,clang -O3 + LTO + PGO (poly8),2,1992458
+mono-a,clang -O3 + LTO + PGO (poly8),2,1995042
+recipe,clang -O3 + LTO recipe interpreter,2,2607083
+recipe,clang -O3 + LTO recipe interpreter,2,2110209
+recipe,clang -O3 + LTO recipe interpreter,2,2291000
+recipe,clang -O3 + LTO recipe interpreter,2,2272250
+recipe,clang -O3 + LTO recipe interpreter,2,2145083
+recipe,clang -O3 + LTO recipe interpreter,2,2094292
+poly8,clang -O3 + LTO + PGO (poly8),2,2636209
+poly8,clang -O3 + LTO + PGO (poly8),2,2208083
+poly8,clang -O3 + LTO + PGO (poly8),2,1974292
+poly8,clang -O3 + LTO + PGO (poly8),2,1942000
+poly8,clang -O3 + LTO + PGO (poly8),2,2107083
+poly8,clang -O3 + LTO + PGO (poly8),2,2123459
+recipe,clang -O3 recipe interpreter,2,2553417
+recipe,clang -O3 recipe interpreter,2,2350541
+recipe,clang -O3 recipe interpreter,2,2071584
+recipe,clang -O3 recipe interpreter,2,1877666
+recipe,clang -O3 recipe interpreter,2,1993708
+recipe,clang -O3 recipe interpreter,2,1952333
+mono-a,clang -O3 + LTO + PGO (mono-a),2,2573209
+mono-a,clang -O3 + LTO + PGO (mono-a),2,1953416
+mono-a,clang -O3 + LTO + PGO (mono-a),2,1953459
+mono-a,clang -O3 + LTO + PGO (mono-a),2,1953417
+mono-a,clang -O3 + LTO + PGO (mono-a),2,1842333
+mono-a,clang -O3 + LTO + PGO (mono-a),2,2039791
+poly8,Bun / JavaScriptCore,2,7061500
+poly8,Bun / JavaScriptCore,2,7199708
+poly8,Bun / JavaScriptCore,2,7082375
+poly8,Bun / JavaScriptCore,2,6423750
+poly8,Bun / JavaScriptCore,2,6016375
+poly8,Bun / JavaScriptCore,2,6355917
+mono-c,clang -O3 + LTO + PGO (mono-b),2,2495292
+mono-c,clang -O3 + LTO + PGO (mono-b),2,2179542
+mono-c,clang -O3 + LTO + PGO (mono-b),2,2480792
+mono-c,clang -O3 + LTO + PGO (mono-b),2,2726958
+mono-c,clang -O3 + LTO + PGO (mono-b),2,2715375
+mono-c,clang -O3 + LTO + PGO (mono-b),2,2292041
+mono-a,clang -O3,2,2572500
+mono-a,clang -O3,2,2169167
+mono-a,clang -O3,2,2213166
+mono-a,clang -O3,2,2014917
+mono-a,clang -O3,2,1911375
+mono-a,clang -O3,2,1937333
+mono-b,Node / V8 --jitless,2,86928083
+mono-b,Node / V8 --jitless,2,87494083
+mono-b,Node / V8 --jitless,2,87114083
+mono-b,Node / V8 --jitless,2,90107916
+mono-b,Node / V8 --jitless,2,87712750
+mono-b,Node / V8 --jitless,2,87171042
+poly8,clang -O3,2,2363333
+poly8,clang -O3,2,2195333
+poly8,clang -O3,2,2072042
+poly8,clang -O3,2,2322042
+poly8,clang -O3,2,1967583
+poly8,clang -O3,2,2361500
+poly8,clang -O3 + host CPU,2,2093667
+poly8,clang -O3 + host CPU,2,2014958
+poly8,clang -O3 + host CPU,2,2083916
+poly8,clang -O3 + host CPU,2,2129625
+poly8,clang -O3 + host CPU,2,2004625
+poly8,clang -O3 + host CPU,2,2045500
+mono-a,clang -O3 + LTO,2,2281209
+mono-a,clang -O3 + LTO,2,2032416
+mono-a,clang -O3 + LTO,2,1643417
+mono-a,clang -O3 + LTO,2,2074333
+mono-a,clang -O3 + LTO,2,1967625
+mono-a,clang -O3 + LTO,2,1901333
+recipe,Node / V8 recipe interpreter,2,85610167
+recipe,Node / V8 recipe interpreter,2,84531958
+recipe,Node / V8 recipe interpreter,2,83811417
+recipe,Node / V8 recipe interpreter,2,84281417
+recipe,Node / V8 recipe interpreter,2,85547125
+recipe,Node / V8 recipe interpreter,2,84176750
+mono-c,clang -O3 + host CPU,2,2495166
+mono-c,clang -O3 + host CPU,2,2206417
+mono-c,clang -O3 + host CPU,2,2217208
+mono-c,clang -O3 + host CPU,2,2118542
+mono-c,clang -O3 + host CPU,2,2292458
+mono-c,clang -O3 + host CPU,2,2355125
+mono-b,clang -O3 + host CPU,2,2792333
+mono-b,clang -O3 + host CPU,2,2674583
+mono-b,clang -O3 + host CPU,2,2858084
+mono-b,clang -O3 + host CPU,2,2725250
+mono-b,clang -O3 + host CPU,2,2180209
+mono-b,clang -O3 + host CPU,2,2046917
+recipe,Bun / JavaScriptCore,2,7367667
+recipe,Bun / JavaScriptCore,2,6559666
+recipe,Bun / JavaScriptCore,2,6361584
+recipe,Bun / JavaScriptCore,2,6698291
+recipe,Bun / JavaScriptCore,2,6650000
+recipe,Bun / JavaScriptCore,2,6951625
+mono-a,clang -O3 direct,2,2401875
+mono-a,clang -O3 direct,2,2361958
+mono-a,clang -O3 direct,2,2193708
+mono-a,clang -O3 direct,2,2300416
+mono-a,clang -O3 direct,2,2215458
+mono-a,clang -O3 direct,2,2215209
+mono-c,clang -O3 + LTO direct,2,2580916
+mono-c,clang -O3 + LTO direct,2,2184083
+mono-c,clang -O3 + LTO direct,2,2010958
+mono-c,clang -O3 + LTO direct,2,2064250
+mono-c,clang -O3 + LTO direct,2,1958958
+mono-c,clang -O3 + LTO direct,2,1999084
+mono-c,clang -O3 + LTO + PGO (mono-c),2,2354458
+mono-c,clang -O3 + LTO + PGO (mono-c),2,2148084
+mono-c,clang -O3 + LTO + PGO (mono-c),2,2034959
+mono-c,clang -O3 + LTO + PGO (mono-c),2,2132291
+mono-c,clang -O3 + LTO + PGO (mono-c),2,2404959
+mono-c,clang -O3 + LTO + PGO (mono-c),2,1972792
+mono-b,clang -O3 + LTO + PGO (mono-a),2,2643542
+mono-b,clang -O3 + LTO + PGO (mono-a),2,2348917
+mono-b,clang -O3 + LTO + PGO (mono-a),2,2241292
+mono-b,clang -O3 + LTO + PGO (mono-a),2,2155875
+mono-b,clang -O3 + LTO + PGO (mono-a),2,1951042
+mono-b,clang -O3 + LTO + PGO (mono-a),2,1978000
+poly8,Node / V8 without inlining,2,88227292
+poly8,Node / V8 without inlining,2,90580959
+poly8,Node / V8 without inlining,2,88761833
+poly8,Node / V8 without inlining,2,87063458
+poly8,Node / V8 without inlining,2,88436583
+poly8,Node / V8 without inlining,2,87307541
+mono-a,clang -O3 + LTO direct,2,2458125
+mono-a,clang -O3 + LTO direct,2,2699791
+mono-a,clang -O3 + LTO direct,2,2332500
+mono-a,clang -O3 + LTO direct,2,2197834
+mono-a,clang -O3 + LTO direct,2,2530125
+mono-a,clang -O3 + LTO direct,2,2013000
+mono-a,clang -O3 + host CPU,2,3224334
+mono-a,clang -O3 + host CPU,2,2806791
+mono-a,clang -O3 + host CPU,2,2679792
+mono-a,clang -O3 + host CPU,2,2543375
+mono-a,clang -O3 + host CPU,2,2172541
+mono-a,clang -O3 + host CPU,2,2543000
+mono-b,Bun / JavaScriptCore,2,6978750
+mono-b,Bun / JavaScriptCore,2,6211208
+mono-b,Bun / JavaScriptCore,2,6576000
+mono-b,Bun / JavaScriptCore,2,6077583
+mono-b,Bun / JavaScriptCore,2,6332833
+mono-b,Bun / JavaScriptCore,2,6805958
+poly8,clang -O3 + LTO + PGO (mono-b),2,2668041
+poly8,clang -O3 + LTO + PGO (mono-b),2,2499916
+poly8,clang -O3 + LTO + PGO (mono-b),2,2102750
+poly8,clang -O3 + LTO + PGO (mono-b),2,2132041
+poly8,clang -O3 + LTO + PGO (mono-b),2,2003084
+poly8,clang -O3 + LTO + PGO (mono-b),2,2109542
+poly8,clang -O3 + LTO + PGO (mono-a),2,2795458
+poly8,clang -O3 + LTO + PGO (mono-a),2,2092000
+poly8,clang -O3 + LTO + PGO (mono-a),2,2163542
+poly8,clang -O3 + LTO + PGO (mono-a),2,2528416
+poly8,clang -O3 + LTO + PGO (mono-a),2,2387792
+poly8,clang -O3 + LTO + PGO (mono-a),2,2370958
+poly8,Node / V8,2,84102750
+poly8,Node / V8,2,84335708
+poly8,Node / V8,2,100599458
+poly8,Node / V8,2,85802208
+poly8,Node / V8,2,83557500
+poly8,Node / V8,2,84647375
+mono-c,Node / V8,2,84655959
+mono-c,Node / V8,2,83830833
+mono-c,Node / V8,2,84724125
+mono-c,Node / V8,2,85459625
+mono-c,Node / V8,2,82430583
+mono-c,Node / V8,2,82792625
+mono-b,clang -O3,2,2778959
+mono-b,clang -O3,2,2481125
+mono-b,clang -O3,2,2869500
+mono-b,clang -O3,2,2151791
+mono-b,clang -O3,2,2071250
+mono-b,clang -O3,2,2120083
+mono-c,clang -O3 + LTO + PGO (mono-a),3,2598334
+mono-c,clang -O3 + LTO + PGO (mono-a),3,2167916
+mono-c,clang -O3 + LTO + PGO (mono-a),3,2036166
+mono-c,clang -O3 + LTO + PGO (mono-a),3,2096334
+mono-c,clang -O3 + LTO + PGO (mono-a),3,2254459
+mono-c,clang -O3 + LTO + PGO (mono-a),3,2075042
+mono-b,clang -O3 + LTO,3,2530792
+mono-b,clang -O3 + LTO,3,2618333
+mono-b,clang -O3 + LTO,3,2601042
+mono-b,clang -O3 + LTO,3,2421083
+mono-b,clang -O3 + LTO,3,2138833
+mono-b,clang -O3 + LTO,3,2115000
+mono-a,clang -O3 + LTO + PGO (poly8),3,2321833
+mono-a,clang -O3 + LTO + PGO (poly8),3,2346791
+mono-a,clang -O3 + LTO + PGO (poly8),3,1892625
+mono-a,clang -O3 + LTO + PGO (poly8),3,2109250
+mono-a,clang -O3 + LTO + PGO (poly8),3,2077625
+mono-a,clang -O3 + LTO + PGO (poly8),3,2070666
+mono-a,clang -O3 + LTO + PGO (mono-b),3,4324666
+mono-a,clang -O3 + LTO + PGO (mono-b),3,2952542
+mono-a,clang -O3 + LTO + PGO (mono-b),3,4006917
+mono-a,clang -O3 + LTO + PGO (mono-b),3,2124334
+mono-a,clang -O3 + LTO + PGO (mono-b),3,2018959
+mono-a,clang -O3 + LTO + PGO (mono-b),3,2136250
+recipe,clang -O3 + host CPU native recipe,3,2584750
+recipe,clang -O3 + host CPU native recipe,3,2182417
+recipe,clang -O3 + host CPU native recipe,3,2001167
+recipe,clang -O3 + host CPU native recipe,3,1866000
+recipe,clang -O3 + host CPU native recipe,3,1999541
+recipe,clang -O3 + host CPU native recipe,3,2122667
+mono-c,Node / V8 without inlining,3,87922208
+mono-c,Node / V8 without inlining,3,86431500
+mono-c,Node / V8 without inlining,3,88692250
+mono-c,Node / V8 without inlining,3,88434500
+mono-c,Node / V8 without inlining,3,89599125
+mono-c,Node / V8 without inlining,3,89525000
+mono-a,clang -O3 + LTO direct,3,2989708
+mono-a,clang -O3 + LTO direct,3,2596500
+mono-a,clang -O3 + LTO direct,3,2280166
+mono-a,clang -O3 + LTO direct,3,2165917
+mono-a,clang -O3 + LTO direct,3,1899750
+mono-a,clang -O3 + LTO direct,3,2014916
+mono-c,Node / V8,3,85302042
+mono-c,Node / V8,3,93710250
+mono-c,Node / V8,3,85122875
+mono-c,Node / V8,3,86658708
+mono-c,Node / V8,3,84479208
+mono-c,Node / V8,3,85260042
+poly8,clang -O3,3,2587875
+poly8,clang -O3,3,2144792
+poly8,clang -O3,3,2098125
+poly8,clang -O3,3,2474625
+poly8,clang -O3,3,2264334
+poly8,clang -O3,3,2521250
+poly8,Node / V8 --jitless,3,88777792
+poly8,Node / V8 --jitless,3,88559875
+poly8,Node / V8 --jitless,3,88036458
+poly8,Node / V8 --jitless,3,88876333
+poly8,Node / V8 --jitless,3,88695958
+poly8,Node / V8 --jitless,3,86395959
+recipe,Bun / JavaScriptCore,3,7090417
+recipe,Bun / JavaScriptCore,3,6628666
+recipe,Bun / JavaScriptCore,3,6902000
+recipe,Bun / JavaScriptCore,3,6549917
+recipe,Bun / JavaScriptCore,3,5934333
+recipe,Bun / JavaScriptCore,3,6263500
+poly8,clang -O3 + LTO + PGO (mono-a),3,2969458
+poly8,clang -O3 + LTO + PGO (mono-a),3,2067708
+poly8,clang -O3 + LTO + PGO (mono-a),3,2208209
+poly8,clang -O3 + LTO + PGO (mono-a),3,2123916
+poly8,clang -O3 + LTO + PGO (mono-a),3,2321834
+poly8,clang -O3 + LTO + PGO (mono-a),3,2376209
+mono-c,clang -O3 + LTO,3,2435042
+mono-c,clang -O3 + LTO,3,2433083
+mono-c,clang -O3 + LTO,3,2041708
+mono-c,clang -O3 + LTO,3,1899750
+mono-c,clang -O3 + LTO,3,2061792
+mono-c,clang -O3 + LTO,3,2071375
+mono-b,clang -O3 + LTO + PGO (mono-c),3,2606667
+mono-b,clang -O3 + LTO + PGO (mono-c),3,2310584
+mono-b,clang -O3 + LTO + PGO (mono-c),3,2206375
+mono-b,clang -O3 + LTO + PGO (mono-c),3,2044542
+mono-b,clang -O3 + LTO + PGO (mono-c),3,2484334
+mono-b,clang -O3 + LTO + PGO (mono-c),3,2136458
+mono-c,clang -O3 + LTO direct,3,2329167
+mono-c,clang -O3 + LTO direct,3,1963541
+mono-c,clang -O3 + LTO direct,3,1997875
+mono-c,clang -O3 + LTO direct,3,1825500
+mono-c,clang -O3 + LTO direct,3,2123375
+mono-c,clang -O3 + LTO direct,3,2118250
+poly8,clang -O3 + LTO + PGO (poly8),3,2171709
+poly8,clang -O3 + LTO + PGO (poly8),3,2241417
+poly8,clang -O3 + LTO + PGO (poly8),3,2483958
+poly8,clang -O3 + LTO + PGO (poly8),3,2468584
+poly8,clang -O3 + LTO + PGO (poly8),3,2293458
+poly8,clang -O3 + LTO + PGO (poly8),3,2142667
+recipe,Node / V8 --jitless,3,87331959
+recipe,Node / V8 --jitless,3,93219166
+recipe,Node / V8 --jitless,3,87904042
+recipe,Node / V8 --jitless,3,88888458
+recipe,Node / V8 --jitless,3,89123583
+recipe,Node / V8 --jitless,3,87994583
+mono-b,Node / V8,3,86428667
+mono-b,Node / V8,3,86070375
+mono-b,Node / V8,3,84401125
+mono-b,Node / V8,3,89156292
+mono-b,Node / V8,3,85187250
+mono-b,Node / V8,3,84878583
+poly8,clang -O3 direct,3,3137250
+poly8,clang -O3 direct,3,2269125
+poly8,clang -O3 direct,3,2398209
+poly8,clang -O3 direct,3,2520500
+poly8,clang -O3 direct,3,2124291
+poly8,clang -O3 direct,3,2123958
+mono-a,Bun / JavaScriptCore,3,6695833
+mono-a,Bun / JavaScriptCore,3,6579125
+mono-a,Bun / JavaScriptCore,3,6311250
+mono-a,Bun / JavaScriptCore,3,6837917
+mono-a,Bun / JavaScriptCore,3,7699666
+mono-a,Bun / JavaScriptCore,3,7178875
+poly8,clang -O3 + LTO,3,2952541
+poly8,clang -O3 + LTO,3,2166667
+poly8,clang -O3 + LTO,3,1956667
+poly8,clang -O3 + LTO,3,2051583
+poly8,clang -O3 + LTO,3,2007500
+poly8,clang -O3 + LTO,3,2095375
+mono-b,clang -O3 + LTO direct,3,2222500
+mono-b,clang -O3 + LTO direct,3,1973541
+mono-b,clang -O3 + LTO direct,3,2229792
+mono-b,clang -O3 + LTO direct,3,2122959
+mono-b,clang -O3 + LTO direct,3,2305084
+mono-b,clang -O3 + LTO direct,3,2569167
+mono-c,clang -O3 + host CPU,3,2366958
+mono-c,clang -O3 + host CPU,3,2102542
+mono-c,clang -O3 + host CPU,3,2042375
+mono-c,clang -O3 + host CPU,3,2125250
+mono-c,clang -O3 + host CPU,3,2306542
+mono-c,clang -O3 + host CPU,3,1972208
+mono-a,Node / V8 --jitless,3,87286167
+mono-a,Node / V8 --jitless,3,87832958
+mono-a,Node / V8 --jitless,3,89164083
+mono-a,Node / V8 --jitless,3,88921625
+mono-a,Node / V8 --jitless,3,87717959
+mono-a,Node / V8 --jitless,3,92971291
+mono-a,clang -O3 + host CPU,3,2444917
+mono-a,clang -O3 + host CPU,3,2023666
+mono-a,clang -O3 + host CPU,3,2008791
+mono-a,clang -O3 + host CPU,3,2307833
+mono-a,clang -O3 + host CPU,3,2012208
+mono-a,clang -O3 + host CPU,3,2102250
+recipe,clang -O3 recipe interpreter,3,2565666
+recipe,clang -O3 recipe interpreter,3,2109208
+recipe,clang -O3 recipe interpreter,3,2243916
+recipe,clang -O3 recipe interpreter,3,2044083
+recipe,clang -O3 recipe interpreter,3,1945958
+recipe,clang -O3 recipe interpreter,3,2169250
+mono-c,clang -O3,3,2902458
+mono-c,clang -O3,3,2783000
+mono-c,clang -O3,3,2274875
+mono-c,clang -O3,3,2006000
+mono-c,clang -O3,3,1949458
+mono-c,clang -O3,3,2089166
+poly8,Bun / JavaScriptCore,3,7173375
+poly8,Bun / JavaScriptCore,3,6707917
+poly8,Bun / JavaScriptCore,3,6532458
+poly8,Bun / JavaScriptCore,3,6242291
+poly8,Bun / JavaScriptCore,3,6121917
+poly8,Bun / JavaScriptCore,3,6385000
+mono-a,Node / V8,3,87721000
+mono-a,Node / V8,3,83643583
+mono-a,Node / V8,3,83100166
+mono-a,Node / V8,3,85539667
+mono-a,Node / V8,3,83858250
+mono-a,Node / V8,3,84527042
+mono-c,clang -O3 + LTO + PGO (mono-b),3,2879833
+mono-c,clang -O3 + LTO + PGO (mono-b),3,2520375
+mono-c,clang -O3 + LTO + PGO (mono-b),3,2192916
+mono-c,clang -O3 + LTO + PGO (mono-b),3,2417625
+mono-c,clang -O3 + LTO + PGO (mono-b),3,1955500
+mono-c,clang -O3 + LTO + PGO (mono-b),3,2000541
+recipe,Node / V8 recipe interpreter,3,87144500
+recipe,Node / V8 recipe interpreter,3,83855292
+recipe,Node / V8 recipe interpreter,3,85042333
+recipe,Node / V8 recipe interpreter,3,85832750
+recipe,Node / V8 recipe interpreter,3,84080500
+recipe,Node / V8 recipe interpreter,3,84437708
+mono-b,Node / V8 without inlining,3,87678458
+mono-b,Node / V8 without inlining,3,88898500
+mono-b,Node / V8 without inlining,3,95176000
+mono-b,Node / V8 without inlining,3,89689333
+mono-b,Node / V8 without inlining,3,88125459
+mono-b,Node / V8 without inlining,3,87897292
+mono-c,clang -O3 + LTO + PGO (poly8),3,2718292
+mono-c,clang -O3 + LTO + PGO (poly8),3,2116625
+mono-c,clang -O3 + LTO + PGO (poly8),3,2120667
+mono-c,clang -O3 + LTO + PGO (poly8),3,2427292
+mono-c,clang -O3 + LTO + PGO (poly8),3,2202417
+mono-c,clang -O3 + LTO + PGO (poly8),3,2015583
+mono-b,clang -O3 + LTO + PGO (mono-a),3,2590041
+mono-b,clang -O3 + LTO + PGO (mono-a),3,2021958
+mono-b,clang -O3 + LTO + PGO (mono-a),3,2317167
+mono-b,clang -O3 + LTO + PGO (mono-a),3,2225208
+mono-b,clang -O3 + LTO + PGO (mono-a),3,2187500
+mono-b,clang -O3 + LTO + PGO (mono-a),3,2125000
+mono-c,Node / V8 --jitless,3,88104042
+mono-c,Node / V8 --jitless,3,87061791
+mono-c,Node / V8 --jitless,3,87052334
+mono-c,Node / V8 --jitless,3,89323500
+mono-c,Node / V8 --jitless,3,87497917
+mono-c,Node / V8 --jitless,3,89232208
+poly8,Node / V8 without inlining,3,89175917
+poly8,Node / V8 without inlining,3,87979542
+poly8,Node / V8 without inlining,3,88419708
+poly8,Node / V8 without inlining,3,91070750
+poly8,Node / V8 without inlining,3,99754208
+poly8,Node / V8 without inlining,3,89435750
+mono-b,clang -O3,3,2921458
+mono-b,clang -O3,3,2563584
+mono-b,clang -O3,3,2436583
+mono-b,clang -O3,3,1947292
+mono-b,clang -O3,3,2113834
+mono-b,clang -O3,3,2217333
+mono-a,clang -O3,3,2752583
+mono-a,clang -O3,3,2144959
+mono-a,clang -O3,3,2326583
+mono-a,clang -O3,3,2182500
+mono-a,clang -O3,3,2036541
+mono-a,clang -O3,3,1844125
+recipe,clang -O3 native recipe,3,2705750
+recipe,clang -O3 native recipe,3,2025625
+recipe,clang -O3 native recipe,3,1921500
+recipe,clang -O3 native recipe,3,2065666
+recipe,clang -O3 native recipe,3,1971166
+recipe,clang -O3 native recipe,3,1848833
+poly8,clang -O3 + host CPU,3,2458708
+poly8,clang -O3 + host CPU,3,2247667
+poly8,clang -O3 + host CPU,3,2191875
+poly8,clang -O3 + host CPU,3,2220500
+poly8,clang -O3 + host CPU,3,2389000
+poly8,clang -O3 + host CPU,3,2011709
+mono-b,Bun / JavaScriptCore,3,6846417
+mono-b,Bun / JavaScriptCore,3,6699416
+mono-b,Bun / JavaScriptCore,3,6840791
+mono-b,Bun / JavaScriptCore,3,7150042
+mono-b,Bun / JavaScriptCore,3,6794000
+mono-b,Bun / JavaScriptCore,3,6244042
+mono-c,clang -O3 + LTO + PGO (mono-c),3,2409375
+mono-c,clang -O3 + LTO + PGO (mono-c),3,2534292
+mono-c,clang -O3 + LTO + PGO (mono-c),3,2429583
+mono-c,clang -O3 + LTO + PGO (mono-c),3,2781000
+mono-c,clang -O3 + LTO + PGO (mono-c),3,2345208
+mono-c,clang -O3 + LTO + PGO (mono-c),3,2656083
+poly8,clang -O3 + LTO + PGO (mono-b),3,2781750
+poly8,clang -O3 + LTO + PGO (mono-b),3,2054458
+poly8,clang -O3 + LTO + PGO (mono-b),3,2046417
+poly8,clang -O3 + LTO + PGO (mono-b),3,1847834
+poly8,clang -O3 + LTO + PGO (mono-b),3,2070209
+poly8,clang -O3 + LTO + PGO (mono-b),3,2063500
+mono-c,clang -O3 direct,3,2575792
+mono-c,clang -O3 direct,3,2463000
+mono-c,clang -O3 direct,3,2137667
+mono-c,clang -O3 direct,3,1964375
+mono-c,clang -O3 direct,3,2141209
+mono-c,clang -O3 direct,3,1845583
+recipe,clang -O3 + LTO recipe interpreter,3,2525334
+recipe,clang -O3 + LTO recipe interpreter,3,1934917
+recipe,clang -O3 + LTO recipe interpreter,3,2304416
+recipe,clang -O3 + LTO recipe interpreter,3,2101084
+recipe,clang -O3 + LTO recipe interpreter,3,1906584
+recipe,clang -O3 + LTO recipe interpreter,3,2015542
+poly8,clang -O3 + LTO direct,3,2740375
+poly8,clang -O3 + LTO direct,3,2032958
+poly8,clang -O3 + LTO direct,3,1986417
+poly8,clang -O3 + LTO direct,3,2070708
+poly8,clang -O3 + LTO direct,3,2134375
+poly8,clang -O3 + LTO direct,3,2416959
+mono-a,Node / V8 without inlining,3,88709042
+mono-a,Node / V8 without inlining,3,89964041
+mono-a,Node / V8 without inlining,3,89838750
+mono-a,Node / V8 without inlining,3,88309375
+mono-a,Node / V8 without inlining,3,88304167
+mono-a,Node / V8 without inlining,3,88962416
+mono-a,clang -O3 + LTO + PGO (mono-a),3,2699292
+mono-a,clang -O3 + LTO + PGO (mono-a),3,2077250
+mono-a,clang -O3 + LTO + PGO (mono-a),3,2053334
+mono-a,clang -O3 + LTO + PGO (mono-a),3,2318292
+mono-a,clang -O3 + LTO + PGO (mono-a),3,2066750
+mono-a,clang -O3 + LTO + PGO (mono-a),3,2295958
+recipe,Node / V8,3,84219500
+recipe,Node / V8,3,83687333
+recipe,Node / V8,3,84984375
+recipe,Node / V8,3,84976125
+recipe,Node / V8,3,84544000
+recipe,Node / V8,3,85245209
+mono-b,clang -O3 + host CPU,3,2679958
+mono-b,clang -O3 + host CPU,3,2060458
+mono-b,clang -O3 + host CPU,3,2278209
+mono-b,clang -O3 + host CPU,3,2167708
+mono-b,clang -O3 + host CPU,3,2394584
+mono-b,clang -O3 + host CPU,3,2208000
+mono-b,clang -O3 + LTO + PGO (mono-b),3,2393917
+mono-b,clang -O3 + LTO + PGO (mono-b),3,2389166
+mono-b,clang -O3 + LTO + PGO (mono-b),3,2196500
+mono-b,clang -O3 + LTO + PGO (mono-b),3,1969167
+mono-b,clang -O3 + LTO + PGO (mono-b),3,1799708
+mono-b,clang -O3 + LTO + PGO (mono-b),3,1886500
+mono-c,Bun / JavaScriptCore,3,7236708
+mono-c,Bun / JavaScriptCore,3,6193375
+mono-c,Bun / JavaScriptCore,3,6383000
+mono-c,Bun / JavaScriptCore,3,6169625
+mono-c,Bun / JavaScriptCore,3,5840959
+mono-c,Bun / JavaScriptCore,3,6344375
+mono-b,clang -O3 + LTO + PGO (poly8),3,2711917
+mono-b,clang -O3 + LTO + PGO (poly8),3,2056333
+mono-b,clang -O3 + LTO + PGO (poly8),3,2388625
+mono-b,clang -O3 + LTO + PGO (poly8),3,2194834
+mono-b,clang -O3 + LTO + PGO (poly8),3,1927041
+mono-b,clang -O3 + LTO + PGO (poly8),3,2116833
+poly8,clang -O3 + LTO + PGO (mono-c),3,2303292
+poly8,clang -O3 + LTO + PGO (mono-c),3,2098833
+poly8,clang -O3 + LTO + PGO (mono-c),3,2305917
+poly8,clang -O3 + LTO + PGO (mono-c),3,2050833
+poly8,clang -O3 + LTO + PGO (mono-c),3,2079625
+poly8,clang -O3 + LTO + PGO (mono-c),3,2293708
+mono-a,clang -O3 + LTO,3,2297166
+mono-a,clang -O3 + LTO,3,2371125
+mono-a,clang -O3 + LTO,3,2135000
+mono-a,clang -O3 + LTO,3,2132917
+mono-a,clang -O3 + LTO,3,2328417
+mono-a,clang -O3 + LTO,3,2197125
+poly8,Node / V8,3,84889083
+poly8,Node / V8,3,84561959
+poly8,Node / V8,3,83936917
+poly8,Node / V8,3,84625458
+poly8,Node / V8,3,84240792
+poly8,Node / V8,3,84595542
+mono-a,clang -O3 direct,3,2243792
+mono-a,clang -O3 direct,3,2001667
+mono-a,clang -O3 direct,3,2075834
+mono-a,clang -O3 direct,3,2058042
+mono-a,clang -O3 direct,3,2135000
+mono-a,clang -O3 direct,3,2494083
+mono-b,clang -O3 direct,3,2627708
+mono-b,clang -O3 direct,3,2784625
+mono-b,clang -O3 direct,3,2152542
+mono-b,clang -O3 direct,3,2059250
+mono-b,clang -O3 direct,3,1994708
+mono-b,clang -O3 direct,3,2218500
+mono-b,Node / V8 --jitless,3,94689542
+mono-b,Node / V8 --jitless,3,89291916
+mono-b,Node / V8 --jitless,3,87907791
+mono-b,Node / V8 --jitless,3,88006208
+mono-b,Node / V8 --jitless,3,88275542
+mono-b,Node / V8 --jitless,3,88612708
+mono-a,clang -O3 + LTO + PGO (mono-c),3,2775250
+mono-a,clang -O3 + LTO + PGO (mono-c),3,2242416
+mono-a,clang -O3 + LTO + PGO (mono-c),3,2189250
+mono-a,clang -O3 + LTO + PGO (mono-c),3,2567167
+mono-a,clang -O3 + LTO + PGO (mono-c),3,2221875
+mono-a,clang -O3 + LTO + PGO (mono-c),3,2339583
+mono-b,clang -O3 + LTO + PGO (mono-a),4,2805417
+mono-b,clang -O3 + LTO + PGO (mono-a),4,1974916
+mono-b,clang -O3 + LTO + PGO (mono-a),4,2283000
+mono-b,clang -O3 + LTO + PGO (mono-a),4,2070750
+mono-b,clang -O3 + LTO + PGO (mono-a),4,2294917
+mono-b,clang -O3 + LTO + PGO (mono-a),4,2104667
+mono-a,clang -O3 + LTO direct,4,2198541
+mono-a,clang -O3 + LTO direct,4,2096625
+mono-a,clang -O3 + LTO direct,4,1854875
+mono-a,clang -O3 + LTO direct,4,1919417
+mono-a,clang -O3 + LTO direct,4,1895375
+mono-a,clang -O3 + LTO direct,4,2066833
+mono-c,Node / V8 --jitless,4,87331458
+mono-c,Node / V8 --jitless,4,88523625
+mono-c,Node / V8 --jitless,4,90320833
+mono-c,Node / V8 --jitless,4,87188709
+mono-c,Node / V8 --jitless,4,88065709
+mono-c,Node / V8 --jitless,4,88639708
+recipe,Bun / JavaScriptCore,4,7374041
+recipe,Bun / JavaScriptCore,4,7067500
+recipe,Bun / JavaScriptCore,4,6734500
+recipe,Bun / JavaScriptCore,4,6432042
+recipe,Bun / JavaScriptCore,4,6538667
+recipe,Bun / JavaScriptCore,4,6344333
+mono-a,Bun / JavaScriptCore,4,6359000
+mono-a,Bun / JavaScriptCore,4,6259208
+mono-a,Bun / JavaScriptCore,4,7330333
+mono-a,Bun / JavaScriptCore,4,7383917
+mono-a,Bun / JavaScriptCore,4,6997916
+mono-a,Bun / JavaScriptCore,4,6604500
+mono-a,clang -O3 + LTO + PGO (mono-b),4,2666583
+mono-a,clang -O3 + LTO + PGO (mono-b),4,2037875
+mono-a,clang -O3 + LTO + PGO (mono-b),4,2087500
+mono-a,clang -O3 + LTO + PGO (mono-b),4,2270834
+mono-a,clang -O3 + LTO + PGO (mono-b),4,2305958
+mono-a,clang -O3 + LTO + PGO (mono-b),4,2191042
+recipe,clang -O3 native recipe,4,2631625
+recipe,clang -O3 native recipe,4,2053500
+recipe,clang -O3 native recipe,4,2017250
+recipe,clang -O3 native recipe,4,2221833
+recipe,clang -O3 native recipe,4,2120834
+recipe,clang -O3 native recipe,4,2178958
+poly8,clang -O3 + LTO + PGO (mono-c),4,2291250
+poly8,clang -O3 + LTO + PGO (mono-c),4,2015750
+poly8,clang -O3 + LTO + PGO (mono-c),4,2012208
+poly8,clang -O3 + LTO + PGO (mono-c),4,2036000
+poly8,clang -O3 + LTO + PGO (mono-c),4,2112916
+poly8,clang -O3 + LTO + PGO (mono-c),4,2389458
+recipe,Node / V8 recipe interpreter,4,85432625
+recipe,Node / V8 recipe interpreter,4,84364875
+recipe,Node / V8 recipe interpreter,4,84595541
+recipe,Node / V8 recipe interpreter,4,83350292
+recipe,Node / V8 recipe interpreter,4,84791792
+recipe,Node / V8 recipe interpreter,4,86856666
+mono-a,clang -O3 + LTO + PGO (mono-a),4,2787667
+mono-a,clang -O3 + LTO + PGO (mono-a),4,2185584
+mono-a,clang -O3 + LTO + PGO (mono-a),4,1967500
+mono-a,clang -O3 + LTO + PGO (mono-a),4,1906916
+mono-a,clang -O3 + LTO + PGO (mono-a),4,2183250
+mono-a,clang -O3 + LTO + PGO (mono-a),4,2303167
+mono-a,clang -O3 + LTO + PGO (poly8),4,2272292
+mono-a,clang -O3 + LTO + PGO (poly8),4,2534125
+mono-a,clang -O3 + LTO + PGO (poly8),4,2405917
+mono-a,clang -O3 + LTO + PGO (poly8),4,2135166
+mono-a,clang -O3 + LTO + PGO (poly8),4,2030792
+mono-a,clang -O3 + LTO + PGO (poly8),4,2289417
+poly8,clang -O3 + host CPU,4,2340500
+poly8,clang -O3 + host CPU,4,2131209
+poly8,clang -O3 + host CPU,4,2381375
+poly8,clang -O3 + host CPU,4,1865291
+poly8,clang -O3 + host CPU,4,1966959
+poly8,clang -O3 + host CPU,4,2227791
+mono-c,clang -O3 + LTO + PGO (mono-c),4,2582792
+mono-c,clang -O3 + LTO + PGO (mono-c),4,2717042
+mono-c,clang -O3 + LTO + PGO (mono-c),4,2300583
+mono-c,clang -O3 + LTO + PGO (mono-c),4,2292625
+mono-c,clang -O3 + LTO + PGO (mono-c),4,2149958
+mono-c,clang -O3 + LTO + PGO (mono-c),4,2008958
+mono-c,Node / V8,4,85180042
+mono-c,Node / V8,4,90199958
+mono-c,Node / V8,4,85361375
+mono-c,Node / V8,4,83274583
+mono-c,Node / V8,4,86587334
+mono-c,Node / V8,4,86045250
+mono-b,clang -O3 direct,4,2574750
+mono-b,clang -O3 direct,4,2327708
+mono-b,clang -O3 direct,4,2260167
+mono-b,clang -O3 direct,4,2121458
+mono-b,clang -O3 direct,4,1946708
+mono-b,clang -O3 direct,4,2268333
+mono-b,clang -O3 + host CPU,4,2504625
+mono-b,clang -O3 + host CPU,4,2399500
+mono-b,clang -O3 + host CPU,4,2240500
+mono-b,clang -O3 + host CPU,4,2289708
+mono-b,clang -O3 + host CPU,4,2225667
+mono-b,clang -O3 + host CPU,4,2354709
+mono-a,Node / V8,4,84560667
+mono-a,Node / V8,4,84379125
+mono-a,Node / V8,4,85086375
+mono-a,Node / V8,4,84369209
+mono-a,Node / V8,4,85065334
+mono-a,Node / V8,4,84054625
+poly8,clang -O3 + LTO + PGO (poly8),4,2662375
+poly8,clang -O3 + LTO + PGO (poly8),4,2062250
+poly8,clang -O3 + LTO + PGO (poly8),4,2147041
+poly8,clang -O3 + LTO + PGO (poly8),4,2481875
+poly8,clang -O3 + LTO + PGO (poly8),4,2414375
+poly8,clang -O3 + LTO + PGO (poly8),4,1996125
+mono-b,clang -O3 + LTO + PGO (mono-b),4,2216750
+mono-b,clang -O3 + LTO + PGO (mono-b),4,2055625
+mono-b,clang -O3 + LTO + PGO (mono-b),4,2072667
+mono-b,clang -O3 + LTO + PGO (mono-b),4,2020667
+mono-b,clang -O3 + LTO + PGO (mono-b),4,2030875
+mono-b,clang -O3 + LTO + PGO (mono-b),4,2361542
+poly8,clang -O3,4,2767625
+poly8,clang -O3,4,2433000
+poly8,clang -O3,4,2045083
+poly8,clang -O3,4,2169333
+poly8,clang -O3,4,1884250
+poly8,clang -O3,4,1922209
+mono-c,clang -O3 direct,4,2783667
+mono-c,clang -O3 direct,4,2173209
+mono-c,clang -O3 direct,4,2200375
+mono-c,clang -O3 direct,4,2281584
+mono-c,clang -O3 direct,4,1969333
+mono-c,clang -O3 direct,4,2180875
+mono-a,clang -O3,4,2690625
+mono-a,clang -O3,4,1988000
+mono-a,clang -O3,4,2042458
+mono-a,clang -O3,4,1893959
+mono-a,clang -O3,4,1927167
+mono-a,clang -O3,4,1954583
+recipe,Node / V8 --jitless,4,87591500
+recipe,Node / V8 --jitless,4,87376000
+recipe,Node / V8 --jitless,4,87575458
+recipe,Node / V8 --jitless,4,88885750
+recipe,Node / V8 --jitless,4,87831375
+recipe,Node / V8 --jitless,4,86304875
+mono-c,clang -O3 + LTO + PGO (poly8),4,2702459
+mono-c,clang -O3 + LTO + PGO (poly8),4,2274167
+mono-c,clang -O3 + LTO + PGO (poly8),4,2127500
+mono-c,clang -O3 + LTO + PGO (poly8),4,2111750
+mono-c,clang -O3 + LTO + PGO (poly8),4,2362833
+mono-c,clang -O3 + LTO + PGO (poly8),4,2373000
+mono-b,Node / V8 without inlining,4,89527292
+mono-b,Node / V8 without inlining,4,88732417
+mono-b,Node / V8 without inlining,4,88036750
+mono-b,Node / V8 without inlining,4,88659083
+mono-b,Node / V8 without inlining,4,88288208
+mono-b,Node / V8 without inlining,4,88327166
+poly8,clang -O3 + LTO,4,2596459
+poly8,clang -O3 + LTO,4,2282875
+poly8,clang -O3 + LTO,4,2219625
+poly8,clang -O3 + LTO,4,2065084
+poly8,clang -O3 + LTO,4,1986958
+poly8,clang -O3 + LTO,4,1893959
+mono-b,clang -O3 + LTO,4,2677375
+mono-b,clang -O3 + LTO,4,2274625
+mono-b,clang -O3 + LTO,4,2298333
+mono-b,clang -O3 + LTO,4,2487333
+mono-b,clang -O3 + LTO,4,2135375
+mono-b,clang -O3 + LTO,4,2367584
+mono-c,Node / V8 without inlining,4,88766333
+mono-c,Node / V8 without inlining,4,87980459
+mono-c,Node / V8 without inlining,4,89918875
+mono-c,Node / V8 without inlining,4,89525417
+mono-c,Node / V8 without inlining,4,88327875
+mono-c,Node / V8 without inlining,4,89627333
+mono-a,clang -O3 direct,4,2436250
+mono-a,clang -O3 direct,4,2418291
+mono-a,clang -O3 direct,4,2510875
+mono-a,clang -O3 direct,4,2325125
+mono-a,clang -O3 direct,4,2079792
+mono-a,clang -O3 direct,4,1994666
+mono-b,clang -O3 + LTO + PGO (mono-c),4,2840084
+mono-b,clang -O3 + LTO + PGO (mono-c),4,2245458
+mono-b,clang -O3 + LTO + PGO (mono-c),4,2103625
+mono-b,clang -O3 + LTO + PGO (mono-c),4,1967042
+mono-b,clang -O3 + LTO + PGO (mono-c),4,2161750
+mono-b,clang -O3 + LTO + PGO (mono-c),4,1988042
+recipe,Node / V8,4,85265125
+recipe,Node / V8,4,86976417
+recipe,Node / V8,4,83820333
+recipe,Node / V8,4,84698125
+recipe,Node / V8,4,87832125
+recipe,Node / V8,4,89727542
+poly8,clang -O3 direct,4,2989042
+poly8,clang -O3 direct,4,2356833
+poly8,clang -O3 direct,4,2276500
+poly8,clang -O3 direct,4,2558375
+poly8,clang -O3 direct,4,2412542
+poly8,clang -O3 direct,4,2276667
+mono-a,Node / V8 --jitless,4,94329833
+mono-a,Node / V8 --jitless,4,88682750
+mono-a,Node / V8 --jitless,4,88205958
+mono-a,Node / V8 --jitless,4,87804541
+mono-a,Node / V8 --jitless,4,88076792
+mono-a,Node / V8 --jitless,4,87464875
+poly8,Node / V8,4,85516500
+poly8,Node / V8,4,83967000
+poly8,Node / V8,4,85865000
+poly8,Node / V8,4,84258333
+poly8,Node / V8,4,83972125
+poly8,Node / V8,4,87379917
+mono-c,clang -O3 + LTO + PGO (mono-b),4,2660042
+mono-c,clang -O3 + LTO + PGO (mono-b),4,2121958
+mono-c,clang -O3 + LTO + PGO (mono-b),4,2065084
+mono-c,clang -O3 + LTO + PGO (mono-b),4,2281833
+mono-c,clang -O3 + LTO + PGO (mono-b),4,2329958
+mono-c,clang -O3 + LTO + PGO (mono-b),4,2332500
+mono-b,Node / V8,4,84329542
+mono-b,Node / V8,4,84170916
+mono-b,Node / V8,4,85795500
+mono-b,Node / V8,4,86845750
+mono-b,Node / V8,4,84690084
+mono-b,Node / V8,4,84540709
+mono-b,Node / V8 --jitless,4,88618709
+mono-b,Node / V8 --jitless,4,87414500
+mono-b,Node / V8 --jitless,4,88150875
+mono-b,Node / V8 --jitless,4,88889208
+mono-b,Node / V8 --jitless,4,86715208
+mono-b,Node / V8 --jitless,4,87760667
+recipe,clang -O3 recipe interpreter,4,3063958
+recipe,clang -O3 recipe interpreter,4,2278167
+recipe,clang -O3 recipe interpreter,4,2164208
+recipe,clang -O3 recipe interpreter,4,2076791
+recipe,clang -O3 recipe interpreter,4,2188958
+recipe,clang -O3 recipe interpreter,4,2282875
+poly8,clang -O3 + LTO direct,4,2640959
+poly8,clang -O3 + LTO direct,4,2105208
+poly8,clang -O3 + LTO direct,4,2179875
+poly8,clang -O3 + LTO direct,4,1891250
+poly8,clang -O3 + LTO direct,4,2072958
+poly8,clang -O3 + LTO direct,4,1912417
+poly8,Node / V8 --jitless,4,86682291
+poly8,Node / V8 --jitless,4,89737042
+poly8,Node / V8 --jitless,4,89256042
+poly8,Node / V8 --jitless,4,88420875
+poly8,Node / V8 --jitless,4,93126125
+poly8,Node / V8 --jitless,4,87215916
+recipe,clang -O3 + LTO recipe interpreter,4,3084625
+recipe,clang -O3 + LTO recipe interpreter,4,2369042
+recipe,clang -O3 + LTO recipe interpreter,4,1983583
+recipe,clang -O3 + LTO recipe interpreter,4,2275958
+recipe,clang -O3 + LTO recipe interpreter,4,2031459
+recipe,clang -O3 + LTO recipe interpreter,4,2246042
+mono-a,Node / V8 without inlining,4,90085291
+mono-a,Node / V8 without inlining,4,91934000
+mono-a,Node / V8 without inlining,4,90012458
+mono-a,Node / V8 without inlining,4,87293542
+mono-a,Node / V8 without inlining,4,89824917
+mono-a,Node / V8 without inlining,4,89681250
+mono-c,Bun / JavaScriptCore,4,6911208
+mono-c,Bun / JavaScriptCore,4,6508625
+mono-c,Bun / JavaScriptCore,4,6517666
+mono-c,Bun / JavaScriptCore,4,6148750
+mono-c,Bun / JavaScriptCore,4,6165292
+mono-c,Bun / JavaScriptCore,4,6971750
+mono-b,clang -O3 + LTO direct,4,2647375
+mono-b,clang -O3 + LTO direct,4,2027250
+mono-b,clang -O3 + LTO direct,4,1957583
+mono-b,clang -O3 + LTO direct,4,2416250
+mono-b,clang -O3 + LTO direct,4,2006417
+mono-b,clang -O3 + LTO direct,4,2124625
+mono-b,clang -O3,4,2521625
+mono-b,clang -O3,4,3033959
+mono-b,clang -O3,4,2618417
+mono-b,clang -O3,4,2748541
+mono-b,clang -O3,4,2560458
+mono-b,clang -O3,4,2493375
+poly8,Bun / JavaScriptCore,4,7891375
+poly8,Bun / JavaScriptCore,4,7727250
+poly8,Bun / JavaScriptCore,4,7585833
+poly8,Bun / JavaScriptCore,4,7135083
+poly8,Bun / JavaScriptCore,4,7456834
+poly8,Bun / JavaScriptCore,4,7875375
+mono-c,clang -O3 + LTO direct,4,2724958
+mono-c,clang -O3 + LTO direct,4,2747916
+mono-c,clang -O3 + LTO direct,4,2900000
+mono-c,clang -O3 + LTO direct,4,2717291
+mono-c,clang -O3 + LTO direct,4,2814958
+mono-c,clang -O3 + LTO direct,4,2371625
+mono-b,clang -O3 + LTO + PGO (poly8),4,3169042
+mono-b,clang -O3 + LTO + PGO (poly8),4,2757125
+mono-b,clang -O3 + LTO + PGO (poly8),4,2799416
+mono-b,clang -O3 + LTO + PGO (poly8),4,2533625
+mono-b,clang -O3 + LTO + PGO (poly8),4,2305333
+mono-b,clang -O3 + LTO + PGO (poly8),4,2642083
+recipe,clang -O3 + host CPU native recipe,4,3235584
+recipe,clang -O3 + host CPU native recipe,4,2870166
+recipe,clang -O3 + host CPU native recipe,4,2725041
+recipe,clang -O3 + host CPU native recipe,4,2932292
+recipe,clang -O3 + host CPU native recipe,4,2460042
+recipe,clang -O3 + host CPU native recipe,4,2764833
+mono-a,clang -O3 + host CPU,4,3064708
+mono-a,clang -O3 + host CPU,4,2937375
+mono-a,clang -O3 + host CPU,4,2501458
+mono-a,clang -O3 + host CPU,4,2840791
+mono-a,clang -O3 + host CPU,4,2600625
+mono-a,clang -O3 + host CPU,4,2454917
+mono-a,clang -O3 + LTO,4,2907167
+mono-a,clang -O3 + LTO,4,2457250
+mono-a,clang -O3 + LTO,4,2462542
+mono-a,clang -O3 + LTO,4,2440583
+mono-a,clang -O3 + LTO,4,2299791
+mono-a,clang -O3 + LTO,4,2194250
+poly8,clang -O3 + LTO + PGO (mono-b),4,2675875
+poly8,clang -O3 + LTO + PGO (mono-b),4,2432500
+poly8,clang -O3 + LTO + PGO (mono-b),4,2253917
+poly8,clang -O3 + LTO + PGO (mono-b),4,2324875
+poly8,clang -O3 + LTO + PGO (mono-b),4,2155958
+poly8,clang -O3 + LTO + PGO (mono-b),4,2032584
+mono-c,clang -O3 + LTO,4,2818583
+mono-c,clang -O3 + LTO,4,2310084
+mono-c,clang -O3 + LTO,4,2118125
+mono-c,clang -O3 + LTO,4,2087459
+mono-c,clang -O3 + LTO,4,2090542
+mono-c,clang -O3 + LTO,4,2091250
+mono-c,clang -O3 + host CPU,4,2563291
+mono-c,clang -O3 + host CPU,4,2346666
+mono-c,clang -O3 + host CPU,4,2223791
+mono-c,clang -O3 + host CPU,4,2419042
+mono-c,clang -O3 + host CPU,4,2383916
+mono-c,clang -O3 + host CPU,4,2298917
+poly8,clang -O3 + LTO + PGO (mono-a),4,3078875
+poly8,clang -O3 + LTO + PGO (mono-a),4,2668709
+poly8,clang -O3 + LTO + PGO (mono-a),4,2534875
+poly8,clang -O3 + LTO + PGO (mono-a),4,2744083
+poly8,clang -O3 + LTO + PGO (mono-a),4,2558833
+poly8,clang -O3 + LTO + PGO (mono-a),4,2644834
+mono-a,clang -O3 + LTO + PGO (mono-c),4,3069333
+mono-a,clang -O3 + LTO + PGO (mono-c),4,2961750
+mono-a,clang -O3 + LTO + PGO (mono-c),4,2964583
+mono-a,clang -O3 + LTO + PGO (mono-c),4,2795042
+mono-a,clang -O3 + LTO + PGO (mono-c),4,2606166
+mono-a,clang -O3 + LTO + PGO (mono-c),4,2338417
+poly8,Node / V8 without inlining,4,90240000
+poly8,Node / V8 without inlining,4,88836167
+poly8,Node / V8 without inlining,4,91417584
+poly8,Node / V8 without inlining,4,90465459
+poly8,Node / V8 without inlining,4,113118791
+poly8,Node / V8 without inlining,4,201976500
+mono-c,clang -O3,4,7061917
+mono-c,clang -O3,4,32290458
+mono-c,clang -O3,4,12394416
+mono-c,clang -O3,4,13103875
+mono-c,clang -O3,4,11155208
+mono-c,clang -O3,4,8658459
+mono-b,Bun / JavaScriptCore,4,12407417
+mono-b,Bun / JavaScriptCore,4,8980750
+mono-b,Bun / JavaScriptCore,4,14212042
+mono-b,Bun / JavaScriptCore,4,20922042
+mono-b,Bun / JavaScriptCore,4,11311500
+mono-b,Bun / JavaScriptCore,4,7295125
+mono-c,clang -O3 + LTO + PGO (mono-a),4,2937375
+mono-c,clang -O3 + LTO + PGO (mono-a),4,2719125
+mono-c,clang -O3 + LTO + PGO (mono-a),4,2416917
+mono-c,clang -O3 + LTO + PGO (mono-a),4,2747167
+mono-c,clang -O3 + LTO + PGO (mono-a),4,3000125
+mono-c,clang -O3 + LTO + PGO (mono-a),4,2647791
+mono-c,clang -O3 + LTO + PGO (mono-a),5,3025333
+mono-c,clang -O3 + LTO + PGO (mono-a),5,2894667
+mono-c,clang -O3 + LTO + PGO (mono-a),5,2884625
+mono-c,clang -O3 + LTO + PGO (mono-a),5,5990542
+mono-c,clang -O3 + LTO + PGO (mono-a),5,3604208
+mono-c,clang -O3 + LTO + PGO (mono-a),5,4362084
+mono-c,clang -O3 + LTO direct,5,5208875
+mono-c,clang -O3 + LTO direct,5,5173208
+mono-c,clang -O3 + LTO direct,5,4820375
+mono-c,clang -O3 + LTO direct,5,3270708
+mono-c,clang -O3 + LTO direct,5,2893917
+mono-c,clang -O3 + LTO direct,5,2688166
+recipe,Bun / JavaScriptCore,5,7408125
+recipe,Bun / JavaScriptCore,5,7907708
+recipe,Bun / JavaScriptCore,5,9541583
+recipe,Bun / JavaScriptCore,5,7909875
+recipe,Bun / JavaScriptCore,5,8065959
+recipe,Bun / JavaScriptCore,5,7968916
+mono-b,clang -O3 + LTO,5,3965083
+mono-b,clang -O3 + LTO,5,2929333
+mono-b,clang -O3 + LTO,5,2709833
+mono-b,clang -O3 + LTO,5,2933209
+mono-b,clang -O3 + LTO,5,3089584
+mono-b,clang -O3 + LTO,5,2787833
+mono-a,clang -O3 + LTO + PGO (mono-b),5,2835833
+mono-a,clang -O3 + LTO + PGO (mono-b),5,3138833
+mono-a,clang -O3 + LTO + PGO (mono-b),5,2798291
+mono-a,clang -O3 + LTO + PGO (mono-b),5,2978708
+mono-a,clang -O3 + LTO + PGO (mono-b),5,2554291
+mono-a,clang -O3 + LTO + PGO (mono-b),5,2783958
+mono-c,clang -O3 + LTO + PGO (mono-c),5,3391375
+mono-c,clang -O3 + LTO + PGO (mono-c),5,2351000
+mono-c,clang -O3 + LTO + PGO (mono-c),5,2495000
+mono-c,clang -O3 + LTO + PGO (mono-c),5,3176667
+mono-c,clang -O3 + LTO + PGO (mono-c),5,2775833
+mono-c,clang -O3 + LTO + PGO (mono-c),5,2269625
+mono-b,clang -O3 + host CPU,5,2855459
+mono-b,clang -O3 + host CPU,5,2670042
+mono-b,clang -O3 + host CPU,5,3039917
+mono-b,clang -O3 + host CPU,5,2464416
+mono-b,clang -O3 + host CPU,5,2370000
+mono-b,clang -O3 + host CPU,5,2798625
+poly8,Node / V8 --jitless,5,94154542
+poly8,Node / V8 --jitless,5,98601292
+poly8,Node / V8 --jitless,5,108509084
+poly8,Node / V8 --jitless,5,93728958
+poly8,Node / V8 --jitless,5,96576916
+poly8,Node / V8 --jitless,5,93938583
+recipe,Node / V8 recipe interpreter,5,91728250
+recipe,Node / V8 recipe interpreter,5,94229959
+recipe,Node / V8 recipe interpreter,5,93271250
+recipe,Node / V8 recipe interpreter,5,91151000
+recipe,Node / V8 recipe interpreter,5,91958625
+recipe,Node / V8 recipe interpreter,5,92694042
+poly8,clang -O3 direct,5,2826125
+poly8,clang -O3 direct,5,3112167
+poly8,clang -O3 direct,5,2743708
+poly8,clang -O3 direct,5,2930125
+poly8,clang -O3 direct,5,2778792
+poly8,clang -O3 direct,5,2789125
+poly8,clang -O3 + LTO + PGO (poly8),5,3048042
+poly8,clang -O3 + LTO + PGO (poly8),5,2855083
+poly8,clang -O3 + LTO + PGO (poly8),5,2628291
+poly8,clang -O3 + LTO + PGO (poly8),5,2921250
+poly8,clang -O3 + LTO + PGO (poly8),5,2913541
+poly8,clang -O3 + LTO + PGO (poly8),5,2449167
+poly8,clang -O3 + LTO + PGO (mono-b),5,3317458
+poly8,clang -O3 + LTO + PGO (mono-b),5,3231709
+poly8,clang -O3 + LTO + PGO (mono-b),5,2520792
+poly8,clang -O3 + LTO + PGO (mono-b),5,2749709
+poly8,clang -O3 + LTO + PGO (mono-b),5,2618292
+poly8,clang -O3 + LTO + PGO (mono-b),5,2479750
+mono-a,Node / V8 --jitless,5,94730500
+mono-a,Node / V8 --jitless,5,95793625
+mono-a,Node / V8 --jitless,5,94371250
+mono-a,Node / V8 --jitless,5,95996167
+mono-a,Node / V8 --jitless,5,95543625
+mono-a,Node / V8 --jitless,5,95869167
+recipe,clang -O3 + LTO recipe interpreter,5,2991333
+recipe,clang -O3 + LTO recipe interpreter,5,2990208
+recipe,clang -O3 + LTO recipe interpreter,5,2591834
+recipe,clang -O3 + LTO recipe interpreter,5,2330584
+recipe,clang -O3 + LTO recipe interpreter,5,2544125
+recipe,clang -O3 + LTO recipe interpreter,5,2816875
+mono-b,clang -O3 + LTO + PGO (mono-a),5,3029208
+mono-b,clang -O3 + LTO + PGO (mono-a),5,2552750
+mono-b,clang -O3 + LTO + PGO (mono-a),5,3296000
+mono-b,clang -O3 + LTO + PGO (mono-a),5,4407583
+mono-b,clang -O3 + LTO + PGO (mono-a),5,6225958
+mono-b,clang -O3 + LTO + PGO (mono-a),5,5157917
+mono-b,clang -O3,5,4615125
+mono-b,clang -O3,5,4562167
+mono-b,clang -O3,5,3770875
+mono-b,clang -O3,5,2549458
+mono-b,clang -O3,5,3141541
+mono-b,clang -O3,5,2504083
+mono-a,clang -O3 + LTO + PGO (poly8),5,3021125
+mono-a,clang -O3 + LTO + PGO (poly8),5,2619291
+mono-a,clang -O3 + LTO + PGO (poly8),5,2555375
+mono-a,clang -O3 + LTO + PGO (poly8),5,2731916
+mono-a,clang -O3 + LTO + PGO (poly8),5,2541625
+mono-a,clang -O3 + LTO + PGO (poly8),5,2899791
+mono-a,Node / V8 without inlining,5,96285584
+mono-a,Node / V8 without inlining,5,159659583
+mono-a,Node / V8 without inlining,5,109089125
+mono-a,Node / V8 without inlining,5,100291708
+mono-a,Node / V8 without inlining,5,93652042
+mono-a,Node / V8 without inlining,5,94796250
+mono-b,clang -O3 + LTO + PGO (mono-b),5,3114250
+mono-b,clang -O3 + LTO + PGO (mono-b),5,2921334
+mono-b,clang -O3 + LTO + PGO (mono-b),5,2618583
+mono-b,clang -O3 + LTO + PGO (mono-b),5,2660708
+mono-b,clang -O3 + LTO + PGO (mono-b),5,2893209
+mono-b,clang -O3 + LTO + PGO (mono-b),5,2677667
+mono-a,clang -O3 + LTO,5,3425792
+mono-a,clang -O3 + LTO,5,2832916
+mono-a,clang -O3 + LTO,5,3129375
+mono-a,clang -O3 + LTO,5,2397125
+mono-a,clang -O3 + LTO,5,2652166
+mono-a,clang -O3 + LTO,5,2737708
+mono-a,clang -O3 + LTO direct,5,2965084
+mono-a,clang -O3 + LTO direct,5,2578917
+mono-a,clang -O3 + LTO direct,5,2601542
+mono-a,clang -O3 + LTO direct,5,2238292
+mono-a,clang -O3 + LTO direct,5,2886375
+mono-a,clang -O3 + LTO direct,5,2803875
+poly8,clang -O3,5,3145625
+poly8,clang -O3,5,2533500
+poly8,clang -O3,5,2847209
+poly8,clang -O3,5,2615167
+poly8,clang -O3,5,2251000
+poly8,clang -O3,5,2530542
+recipe,clang -O3 + host CPU native recipe,5,2974375
+recipe,clang -O3 + host CPU native recipe,5,2581959
+recipe,clang -O3 + host CPU native recipe,5,2436583
+recipe,clang -O3 + host CPU native recipe,5,2483167
+recipe,clang -O3 + host CPU native recipe,5,2428875
+recipe,clang -O3 + host CPU native recipe,5,2879917
+mono-a,clang -O3,5,2940667
+mono-a,clang -O3,5,2760667
+mono-a,clang -O3,5,3060917
+mono-a,clang -O3,5,3047167
+mono-a,clang -O3,5,2667959
+mono-a,clang -O3,5,2725791
+poly8,clang -O3 + host CPU,5,2685875
+poly8,clang -O3 + host CPU,5,2720083
+poly8,clang -O3 + host CPU,5,2445667
+poly8,clang -O3 + host CPU,5,2532584
+poly8,clang -O3 + host CPU,5,2550875
+poly8,clang -O3 + host CPU,5,2802416
+poly8,Node / V8 without inlining,5,94282375
+poly8,Node / V8 without inlining,5,91794042
+poly8,Node / V8 without inlining,5,94836084
+poly8,Node / V8 without inlining,5,92965042
+poly8,Node / V8 without inlining,5,93328416
+poly8,Node / V8 without inlining,5,95571166
+mono-a,clang -O3 direct,5,3194750
+mono-a,clang -O3 direct,5,3601250
+mono-a,clang -O3 direct,5,2791917
+mono-a,clang -O3 direct,5,2748625
+mono-a,clang -O3 direct,5,2511125
+mono-a,clang -O3 direct,5,2596625
+mono-c,clang -O3,5,2774833
+mono-c,clang -O3,5,3100417
+mono-c,clang -O3,5,2743917
+mono-c,clang -O3,5,2754459
+mono-c,clang -O3,5,2662084
+mono-c,clang -O3,5,2312458
+mono-c,Node / V8 --jitless,5,97053958
+mono-c,Node / V8 --jitless,5,96893333
+mono-c,Node / V8 --jitless,5,94177458
+mono-c,Node / V8 --jitless,5,95139042
+mono-c,Node / V8 --jitless,5,96597625
+mono-c,Node / V8 --jitless,5,95179042
+recipe,clang -O3 recipe interpreter,5,3137666
+recipe,clang -O3 recipe interpreter,5,2679084
+recipe,clang -O3 recipe interpreter,5,2457333
+recipe,clang -O3 recipe interpreter,5,2657625
+recipe,clang -O3 recipe interpreter,5,2591208
+recipe,clang -O3 recipe interpreter,5,2820292
+poly8,clang -O3 + LTO direct,5,3062583
+poly8,clang -O3 + LTO direct,5,2969834
+poly8,clang -O3 + LTO direct,5,2656750
+poly8,clang -O3 + LTO direct,5,2600459
+poly8,clang -O3 + LTO direct,5,2669000
+poly8,clang -O3 + LTO direct,5,2607917
+mono-a,clang -O3 + LTO + PGO (mono-c),5,2862250
+mono-a,clang -O3 + LTO + PGO (mono-c),5,2709500
+mono-a,clang -O3 + LTO + PGO (mono-c),5,2646375
+mono-a,clang -O3 + LTO + PGO (mono-c),5,2569166
+mono-a,clang -O3 + LTO + PGO (mono-c),5,2424625
+mono-a,clang -O3 + LTO + PGO (mono-c),5,2888292
+mono-b,Node / V8 without inlining,5,95695084
+mono-b,Node / V8 without inlining,5,98736458
+mono-b,Node / V8 without inlining,5,94984084
+mono-b,Node / V8 without inlining,5,97997917
+mono-b,Node / V8 without inlining,5,96545709
+mono-b,Node / V8 without inlining,5,96789667
+mono-c,clang -O3 + LTO,5,3152542
+mono-c,clang -O3 + LTO,5,2314542
+mono-c,clang -O3 + LTO,5,2672792
+mono-c,clang -O3 + LTO,5,2489875
+mono-c,clang -O3 + LTO,5,2559166
+mono-c,clang -O3 + LTO,5,2768291
+mono-b,clang -O3 direct,5,2873875
+mono-b,clang -O3 direct,5,2470750
+mono-b,clang -O3 direct,5,2702375
+mono-b,clang -O3 direct,5,2606042
+mono-b,clang -O3 direct,5,2657375
+mono-b,clang -O3 direct,5,2809958
+mono-a,Bun / JavaScriptCore,5,7935875
+mono-a,Bun / JavaScriptCore,5,8225166
+mono-a,Bun / JavaScriptCore,5,7685375
+mono-a,Bun / JavaScriptCore,5,8125500
+mono-a,Bun / JavaScriptCore,5,8044666
+mono-a,Bun / JavaScriptCore,5,7490541
+mono-b,clang -O3 + LTO + PGO (mono-c),5,3331208
+mono-b,clang -O3 + LTO + PGO (mono-c),5,2874292
+mono-b,clang -O3 + LTO + PGO (mono-c),5,2562791
+mono-b,clang -O3 + LTO + PGO (mono-c),5,2884916
+mono-b,clang -O3 + LTO + PGO (mono-c),5,2612333
+mono-b,clang -O3 + LTO + PGO (mono-c),5,2738916
+mono-c,clang -O3 direct,5,3763875
+mono-c,clang -O3 direct,5,2571708
+mono-c,clang -O3 direct,5,3010584
+mono-c,clang -O3 direct,5,2612917
+mono-c,clang -O3 direct,5,2624250
+mono-c,clang -O3 direct,5,3446250
+mono-b,clang -O3 + LTO + PGO (poly8),5,2921208
+mono-b,clang -O3 + LTO + PGO (poly8),5,3120875
+mono-b,clang -O3 + LTO + PGO (poly8),5,2845709
+mono-b,clang -O3 + LTO + PGO (poly8),5,2869459
+mono-b,clang -O3 + LTO + PGO (poly8),5,2712917
+mono-b,clang -O3 + LTO + PGO (poly8),5,2598834
+poly8,clang -O3 + LTO + PGO (mono-a),5,2990083
+poly8,clang -O3 + LTO + PGO (mono-a),5,3065375
+poly8,clang -O3 + LTO + PGO (mono-a),5,2743250
+poly8,clang -O3 + LTO + PGO (mono-a),5,2493541
+poly8,clang -O3 + LTO + PGO (mono-a),5,2560041
+poly8,clang -O3 + LTO + PGO (mono-a),5,2763334
+mono-c,Node / V8,5,92613917
+mono-c,Node / V8,5,91433167
+mono-c,Node / V8,5,86835042
+mono-c,Node / V8,5,87564292
+mono-c,Node / V8,5,88024916
+mono-c,Node / V8,5,85550958
+mono-a,Node / V8,5,85556833
+mono-a,Node / V8,5,85140667
+mono-a,Node / V8,5,85008167
+mono-a,Node / V8,5,84271125
+mono-a,Node / V8,5,86942250
+mono-a,Node / V8,5,86572375
+mono-b,Node / V8 --jitless,5,90679458
+mono-b,Node / V8 --jitless,5,92258125
+mono-b,Node / V8 --jitless,5,89583042
+mono-b,Node / V8 --jitless,5,99136791
+mono-b,Node / V8 --jitless,5,96004333
+mono-b,Node / V8 --jitless,5,88459500
+poly8,clang -O3 + LTO + PGO (mono-c),5,2947459
+poly8,clang -O3 + LTO + PGO (mono-c),5,2417083
+poly8,clang -O3 + LTO + PGO (mono-c),5,2175958
+poly8,clang -O3 + LTO + PGO (mono-c),5,1978917
+poly8,clang -O3 + LTO + PGO (mono-c),5,2202167
+poly8,clang -O3 + LTO + PGO (mono-c),5,2277750
+mono-a,clang -O3 + LTO + PGO (mono-a),5,2880792
+mono-a,clang -O3 + LTO + PGO (mono-a),5,2711167
+mono-a,clang -O3 + LTO + PGO (mono-a),5,2343791
+mono-a,clang -O3 + LTO + PGO (mono-a),5,2509292
+mono-a,clang -O3 + LTO + PGO (mono-a),5,2637167
+mono-a,clang -O3 + LTO + PGO (mono-a),5,2087292
+mono-c,Node / V8 without inlining,5,99471791
+mono-c,Node / V8 without inlining,5,90173833
+mono-c,Node / V8 without inlining,5,91747291
+mono-c,Node / V8 without inlining,5,89204250
+mono-c,Node / V8 without inlining,5,89004375
+mono-c,Node / V8 without inlining,5,89484709
+mono-c,clang -O3 + LTO + PGO (poly8),5,2547083
+mono-c,clang -O3 + LTO + PGO (poly8),5,2131083
+mono-c,clang -O3 + LTO + PGO (poly8),5,2211667
+mono-c,clang -O3 + LTO + PGO (poly8),5,2344708
+mono-c,clang -O3 + LTO + PGO (poly8),5,2065000
+mono-c,clang -O3 + LTO + PGO (poly8),5,2350917
+recipe,Node / V8,5,85667541
+recipe,Node / V8,5,85933417
+recipe,Node / V8,5,85859083
+recipe,Node / V8,5,84258083
+recipe,Node / V8,5,84938083
+recipe,Node / V8,5,85724833
+mono-c,clang -O3 + host CPU,5,2298708
+mono-c,clang -O3 + host CPU,5,2451708
+mono-c,clang -O3 + host CPU,5,2264166
+mono-c,clang -O3 + host CPU,5,2159042
+mono-c,clang -O3 + host CPU,5,1907709
+mono-c,clang -O3 + host CPU,5,2232000
+recipe,Node / V8 --jitless,5,88964417
+recipe,Node / V8 --jitless,5,96356458
+recipe,Node / V8 --jitless,5,90185250
+recipe,Node / V8 --jitless,5,90482958
+recipe,Node / V8 --jitless,5,90923209
+recipe,Node / V8 --jitless,5,101385167
+poly8,Bun / JavaScriptCore,5,9549791
+poly8,Bun / JavaScriptCore,5,7801042
+poly8,Bun / JavaScriptCore,5,10025916
+poly8,Bun / JavaScriptCore,5,9579583
+poly8,Bun / JavaScriptCore,5,10645292
+poly8,Bun / JavaScriptCore,5,8099709
+recipe,clang -O3 native recipe,5,2876750
+recipe,clang -O3 native recipe,5,2351000
+recipe,clang -O3 native recipe,5,2258250
+recipe,clang -O3 native recipe,5,2307834
+recipe,clang -O3 native recipe,5,2299791
+recipe,clang -O3 native recipe,5,2698042
+mono-c,Bun / JavaScriptCore,5,7343625
+mono-c,Bun / JavaScriptCore,5,7112375
+mono-c,Bun / JavaScriptCore,5,7366083
+mono-c,Bun / JavaScriptCore,5,7028958
+mono-c,Bun / JavaScriptCore,5,7149125
+mono-c,Bun / JavaScriptCore,5,7410708
+poly8,clang -O3 + LTO,5,2936250
+poly8,clang -O3 + LTO,5,2242125
+poly8,clang -O3 + LTO,5,2223250
+poly8,clang -O3 + LTO,5,2321792
+poly8,clang -O3 + LTO,5,2203875
+poly8,clang -O3 + LTO,5,2097791
+poly8,Node / V8,5,89078209
+poly8,Node / V8,5,86486208
+poly8,Node / V8,5,87175208
+poly8,Node / V8,5,86297791
+poly8,Node / V8,5,85567916
+poly8,Node / V8,5,85992541
+mono-b,Node / V8,5,84141417
+mono-b,Node / V8,5,85337834
+mono-b,Node / V8,5,85400208
+mono-b,Node / V8,5,85343708
+mono-b,Node / V8,5,85205375
+mono-b,Node / V8,5,84882375
+mono-a,clang -O3 + host CPU,5,2489250
+mono-a,clang -O3 + host CPU,5,2584792
+mono-a,clang -O3 + host CPU,5,2578167
+mono-a,clang -O3 + host CPU,5,2645167
+mono-a,clang -O3 + host CPU,5,6192750
+mono-a,clang -O3 + host CPU,5,4848625
+mono-c,clang -O3 + LTO + PGO (mono-b),5,2963750
+mono-c,clang -O3 + LTO + PGO (mono-b),5,2753209
+mono-c,clang -O3 + LTO + PGO (mono-b),5,2390583
+mono-c,clang -O3 + LTO + PGO (mono-b),5,2167542
+mono-c,clang -O3 + LTO + PGO (mono-b),5,2300666
+mono-c,clang -O3 + LTO + PGO (mono-b),5,2237208
+mono-b,clang -O3 + LTO direct,5,2444833
+mono-b,clang -O3 + LTO direct,5,2152625
+mono-b,clang -O3 + LTO direct,5,2200583
+mono-b,clang -O3 + LTO direct,5,2130000
+mono-b,clang -O3 + LTO direct,5,1888500
+mono-b,clang -O3 + LTO direct,5,1972667
+mono-b,Bun / JavaScriptCore,5,7461583
+mono-b,Bun / JavaScriptCore,5,6438875
+mono-b,Bun / JavaScriptCore,5,6584916
+mono-b,Bun / JavaScriptCore,5,7157625
+mono-b,Bun / JavaScriptCore,5,7248000
+mono-b,Bun / JavaScriptCore,5,6678333
